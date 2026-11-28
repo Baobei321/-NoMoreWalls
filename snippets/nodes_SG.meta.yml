@@ -7,6 +7,14 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
+- name: 🇸🇬SG-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 47.131.229.91
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 🇸🇬 新加坡2|@ripaojiedian
   network: ws
@@ -118,19 +126,3 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG_1|4.5MB/s
-  network: ws
-  port: 16618
-  server: fctwi.xiaoyan.io
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
-  ws-opts:
-    headers:
-      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
-    path: /
-  xudp: true
