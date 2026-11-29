@@ -31,6 +31,16 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
+- alpn:
+  - h3
+  name: 🇺🇸233334 | ⚡️Telegram = t.me/L...
+  password: 656cbecc-762f-406d-ae0d-847dae18f67a
+  port: 26003
+  server: 154.31.157.67
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 🇺🇸 美国1|@ripaojiedian
   network: ws

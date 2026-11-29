@@ -1,15 +1,5 @@
 proxies:
-- name: 🇭🇰233150 | ⚡️Telegram = t.me/L...
-  obfs: salamander
-  obfs-password: fcfqz5o4znnjqtrp
-  password: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  port: 443
-  server: hkzfsg2.mateflora.com
-  skip-cert-verify: false
-  sni: hkzfsg2.mateflora.com
-  tls: false
-  type: hysteria2
-- name: 🇭🇰233189 | ⚡️Telegram = t.me/L...
+- name: Tel-@ProxyMtAlpha🐻 8
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
