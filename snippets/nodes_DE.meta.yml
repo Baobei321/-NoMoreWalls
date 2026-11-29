@@ -1,4 +1,12 @@
 proxies:
+- name: 🇩🇪  29@exclavevpn
+  password: 6345ee32-7b62-4584-902d-07cfe588a02e
+  port: 25232
+  server: es2b.h1cloud.club
+  skip-cert-verify: true
+  sni: 03e488t.es9.h1clayd.click
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   encryption: mlkem768x25519plus.native.0rtt.7uOyrccvTH3o41kiN6Rqh7gb3jyvBhcLGhaXL2e1K3o
   name: 🇩🇪DE_4|1.7MB/s

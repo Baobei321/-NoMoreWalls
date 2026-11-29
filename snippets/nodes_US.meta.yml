@@ -1,14 +1,4 @@
 proxies:
-- name: 🇺🇸 24@exclavevpn
-  obfs: salamander
-  obfs-password: re61ep4ancwplwh8
-  password: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  port: 40055
-  server: 154.40.49.216
-  skip-cert-verify: true
-  sni: psstatic.cdn.bcebos.com
-  tls: false
-  type: hysteria2
 - name: 🇺🇸 27@exclavevpn
   password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
@@ -16,7 +6,7 @@ proxies:
   sni: de1-balance.rezproffx.ru
   tls: false
   type: hysteria2
-- name: '🇺🇸 27@exclavevpn #1'
+- name: 📲10@oneclickvpnkeys
   password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
   server: 135.126.21.107
@@ -29,6 +19,14 @@ proxies:
   server: 54.213.89.22
   skip-cert-verify: true
   sni: vk.com
+  tls: false
+  type: hysteria2
+- name: 🇺🇸US-🚀@VPNine1
+  password: bwh-hy2-9f4a7c2e8b1d6053
+  port: 443
+  server: 176.122.147.114
+  skip-cert-verify: true
+  sni: mingabc.duckdns.org
   tls: false
   type: hysteria2
 - client-fingerprint: chrome

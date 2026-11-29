@@ -1,1 +1,9 @@
-proxies: []
+proxies:
+- name: 🇸🇪29@exclavevpn
+  password: 6345ee32-7b62-4584-902d-07cfe588a02e
+  port: 8443
+  server: 213.165.32.210
+  skip-cert-verify: true
+  sni: se-213-165-32-210.sslip.io
+  tls: false
+  type: hysteria2
