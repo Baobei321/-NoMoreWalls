@@ -1,14 +1,1 @@
-proxies:
-- client-fingerprint: chrome
-  name: 🇪🇪EE_1|1.5MB/s
-  network: tcp
-  port: 5269
-  reality-opts:
-    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
-    short-id: '!!str 4b198dc3bfffb7af'
-  server: 82.202.182.32
-  servername: max.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+proxies: []

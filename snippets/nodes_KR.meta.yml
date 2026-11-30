@@ -21,8 +21,3 @@ proxies:
     headers:
       Host: senflarelink-node-4ov84o.pages.dev
     path: '%2F'
-- name: 🇰🇷KR_1|4.1MB/s
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5
