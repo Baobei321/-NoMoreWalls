@@ -7,6 +7,20 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
+- client-fingerprint: chrome
+  flow: ''
+  name: 韩国|@ripaojiedian
+  network: ws
+  port: 8443
+  server: 140.245.78.119
+  servername: senflarelink-node-4ov84o.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+    path: '%2F'
 - name: 🇰🇷KR_1|4.1MB/s
   port: 1080
   server: 59.11.209.162

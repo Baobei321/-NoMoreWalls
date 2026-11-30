@@ -885,7 +885,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 香港3|@ripaojiedian
+  name: 🇭🇰 香港3|@ripaojiedian
   network: tcp
   port: 28418
   reality-opts:
@@ -895,7 +895,7 @@ proxies:
   servername: op.gg
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: e6552569-97ce-430c-a324-53ad1c546e05
@@ -986,23 +986,6 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 日本4|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: '772bef67'
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
   name: 新加坡2|@ripaojiedian
   network: ws
   port: 443
@@ -1037,23 +1020,6 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 美国2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: '4206512a'
-  server: 172.233.142.149
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
   name: 新加坡|@ripaojiedian
   network: ws
   port: 443
@@ -1065,6 +1031,23 @@ proxies:
   tls: false
   type: vless
   uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- client-fingerprint: chrome
+  flow: ''
+  name: 美国2|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
+    short-id: '4206512a'
+  server: 172.233.142.149
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -1090,15 +1073,43 @@ proxies:
   flow: ''
   name: 香港|@ripaojiedian
   network: ws
-  port: 1891
-  server: 216.236.51.44
-  servername: senflarelink-node-71i.pages.dev
+  port: 8443
+  server: 43.255.156.18
+  servername: senflarelink-node-8f0f7s.pages.dev
   tls: true
   type: vless
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: senflarelink-node-71i.pages.dev
+      Host: senflarelink-node-8f0f7s.pages.dev
+    path: '%2F'
+- client-fingerprint: chrome
+  flow: ''
+  name: 韩国|@ripaojiedian
+  network: ws
+  port: 8443
+  server: 140.245.78.119
+  servername: senflarelink-node-4ov84o.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+    path: '%2F'
+- client-fingerprint: chrome
+  flow: ''
+  name: TG频道|@ripaojiedian
+  network: ws
+  port: 443
+  server: 172.64.148.69
+  servername: senflarelink-node-h4pioc.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-h4pioc.pages.dev
     path: '%2F'
 - client-fingerprint: chrome
   name: 🇪🇪EE_1|1.5MB/s

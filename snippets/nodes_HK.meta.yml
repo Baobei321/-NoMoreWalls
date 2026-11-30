@@ -39,7 +39,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 香港3|@ripaojiedian
+  name: 🇭🇰 香港3|@ripaojiedian
   network: tcp
   port: 28418
   reality-opts:
@@ -49,7 +49,7 @@ proxies:
   servername: op.gg
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: e6552569-97ce-430c-a324-53ad1c546e05
@@ -57,13 +57,13 @@ proxies:
   flow: ''
   name: 香港|@ripaojiedian
   network: ws
-  port: 1891
-  server: 216.236.51.44
-  servername: senflarelink-node-71i.pages.dev
+  port: 8443
+  server: 43.255.156.18
+  servername: senflarelink-node-8f0f7s.pages.dev
   tls: true
   type: vless
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: senflarelink-node-71i.pages.dev
+      Host: senflarelink-node-8f0f7s.pages.dev
     path: '%2F'
