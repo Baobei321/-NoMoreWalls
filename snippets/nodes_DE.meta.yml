@@ -7,22 +7,22 @@ proxies:
   sni: 03e488t.es9.h1clayd.click
   tls: false
   type: hysteria2
-- encryption: none
-  name: 🇩🇪DE_1|1.3MB/s
-  network: ws
-  port: '80'
-  server: 104.27.88.172
-  servername: web-app-nr6wpa.app-tp57xz.workers.dev
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-52108a2d5224
-  ws-opts:
-    headers:
-      Host: web-app-nr6wpa.app-tp57xz.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/65.0.3325.162 Safari/537.36
-    path: /api/ws
-  xudp: true
+- name: 🇩🇪234386 | ⚡️Telegram = t.me/L...
+  password: 2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f
+  port: 443
+  server: 144.31.148.87
+  skip-cert-verify: true
+  sni: replay.wwwinternetvideo.click
+  tls: false
+  type: hysteria2
+- name: 🇩🇪DE-🚀@VPNine1
+  password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
+  port: 443
+  server: 94.249.225.71
+  skip-cert-verify: true
+  sni: nl2.nuvoryxdata.com
+  tls: false
+  type: hysteria2
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -30,17 +30,17 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_4|1.6MB/s
+- name: 🇩🇪DE_2|1.8MB/s
   password: 'null'
-  port: '443'
+  port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
   username: 'null'
-- name: 🇩🇪DE_5|1.3MB/s
+- name: 🇩🇪DE_3|3.2MB/s
   password: 'null'
-  port: '443'
+  port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true

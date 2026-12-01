@@ -1,18 +1,4 @@
 proxies:
-- name: 🇺🇸 27@exclavevpn
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  port: 443
-  server: 135.126.21.106
-  sni: de1-balance.rezproffx.ru
-  tls: false
-  type: hysteria2
-- name: 🇩🇪DE_2|3.1MB/s
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  port: 443
-  server: 135.126.21.107
-  sni: de2-balance.rezproffx.ru
-  tls: false
-  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -21,12 +7,11 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 🇺🇸US-🚀@VPNine1
-  password: bwh-hy2-9f4a7c2e8b1d6053
-  port: 443
-  server: 176.122.147.114
-  skip-cert-verify: true
-  sni: mingabc.duckdns.org
+- name: '@OutlineReleasedKey #4'
+  password: 8ea3b839-a364-4402-992d-aa6b5d3d2166
+  port: 4444
+  server: 48.102.214.173
+  sni: fl1.edgeport.cloud
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
@@ -90,6 +75,22 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_6|1.5MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: '!!str 757dc37bbfc27a79'
+  server: 137.175.6.15
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+- client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
   network: ws
@@ -140,9 +141,74 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 🇺🇸US_1|1.2MB/s
+- alterId: 0
+  cipher: auto
+  http-opts:
+    method: GET
+    path:
+    - /3x
+  name: 🇺🇸US_1|1.2MB/s
+  network: http
+  port: 52080
+  server: 107.172.18.132
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_2|1.3MB/s
+  password: dongtaiwang.com
+  port: 11008
+  server: 38.6.222.131
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- name: 🇺🇸US_3|1.1MB/s
   password: l1tlrdx52v
   port: 62000
   server: 66.253.2.69
   type: socks5
   username: u_rb1dba2
+- name: 🇺🇸US_4|2.5MB/s
+  password: 8dOHZ13sx33R1/PQbhTK/w==
+  port: 443
+  server: 34.24.25.1
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
+  x-toolall-mihomo: true
+- name: 🇺🇸US_5|2.5MB/s
+  port: 44499
+  server: 45.61.188.134
+  type: socks5
+- name: 🇺🇸US_7|1.1MB/s
+  password: 1b609740-eec2-11ef-8543-f23c93136cb3
+  port: 5443
+  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  tls: true
+  type: http
+  username: 1b609740-eec2-11ef-8543-f23c93136cb3
+- name: 🇺🇸US_9|2.0MB/s
+  password: 'null'
+  port: '9002'
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_10|1.9MB/s
+  password: ''
+  port: '9443'
+  server: 149.102.227.91
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''

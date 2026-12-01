@@ -1,1 +1,17 @@
-proxies: []
+proxies:
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK_2|4.4MB/s
+  network: ws
+  port: '16622'
+  server: m.cnmjin.net
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  ws-opts:
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    path: /
+  xudp: true

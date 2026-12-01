@@ -1,4 +1,12 @@
 proxies:
+- name: 🇫🇷234430 | ⚡️Telegram = t.me/L...
+  password: dongtaiwang.com
+  port: 22000
+  server: 62.210.124.146
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tls: false
+  type: hysteria2
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
