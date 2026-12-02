@@ -118,3 +118,23 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- name: 🇸🇬SG_1|3.5MB/s
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
+- name: 🇸🇬SG_2|2.3MB/s
+  password: ''
+  port: '9090'
+  server: 159.223.41.216
+  skip-cert-verify: true
+  type: http
+  username: ''
