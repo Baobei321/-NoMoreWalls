@@ -1,5 +1,21 @@
 proxies:
-- name: 🇰🇷KR_1|2.8MB/s
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 韩国|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: '!!str bd4d01addd9e9d51'
+  server: 107.149.126.16
+  servername: www.52pk.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 9807bb01-3d9c-4c8d-97d9-b91dbada1786
+- name: 🇰🇷KR_1|4.3MB/s
   port: 1080
   server: 59.11.209.162
   skip-cert-verify: true

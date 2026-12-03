@@ -6,3 +6,19 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🇬🇧GB_2|2.0MB/s
+  password: ''
+  port: '443'
+  server: 37.120.233.50
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇬🇧GB_3|2.3MB/s
+  password: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
+  port: '443'
+  server: b7342ec0-t9zts0-tnkuks-wujn.uk.oshuawei.com
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b

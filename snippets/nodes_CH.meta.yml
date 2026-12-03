@@ -1,16 +1,9 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇨🇭CH_1|2.2MB/s
-  port: 443
-  reality-opts:
-    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
-    short-id: '!!str 8b8dd8a1c0c468d3'
-  server: 83.141.70.167
-  servername: ch.primarymaster.online
+- name: 🇨🇭CH_1|3.2MB/s
+  password: ''
+  port: '9443'
+  server: 149.88.27.46
   skip-cert-verify: true
-  sni: ch.primarymaster.online
   tls: true
-  type: vless
-  udp: true
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  type: http
+  username: ''

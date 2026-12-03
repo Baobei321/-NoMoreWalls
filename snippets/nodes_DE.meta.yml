@@ -7,22 +7,14 @@ proxies:
   sni: 03e488t.es9.h1clayd.click
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_2|1.5MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: '!!str 6976d670818644cc'
-  server: 196.196.149.18
-  servername: 4935e4t.de25.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  xudp: true
+- name: 🇩🇪 1@exclavevpn
+  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
+  port: 443
+  server: node.codyplus.app
+  skip-cert-verify: true
+  sni: node.unlocknet.store
+  tls: false
+  type: hysteria2
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -30,7 +22,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_4|3.2MB/s
+- name: 🇩🇪DE_2|3.3MB/s
   password: 'null'
   port: 443
   server: 172.64.68.89
@@ -38,53 +30,22 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: DK_speednode_0006
+- name: DK_speednode_0005
+  password: None
   port: 9002
-  server: 158.173.154.5
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  encryption: none
-  name: 🇩🇪DE_7|3.0MB/s
-  network: ws
-  port: '443'
-  server: 172.67.67.89
-  servername: 1.proxy2.us.ci.
+- name: 🇩🇪DE_4|1.7MB/s
+  password: 'null'
+  port: '9002'
+  server: 158.173.154.3
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  ws-opts:
-    headers:
-      Host: 1.proxy2.us.ci.
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/61.0.3163.100 Safari/537.36
-    path: /?ed=2560
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_9|1.6MB/s
-  network: ws
-  port: '2083'
-  server: 172.67.74.177
-  servername: edge.yzkvm.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  ws-opts:
-    headers:
-      Host: edge.yzkvm.top
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /
-  xudp: true
+  type: http
+  username: 'null'
 - name: DE_speednode_0003
   password: None
   port: 443

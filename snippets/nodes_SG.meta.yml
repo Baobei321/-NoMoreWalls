@@ -8,133 +8,58 @@ proxies:
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
-  name: 🇸🇬 新加坡2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
-    short-id: '!!str 9360f0d0'
-  server: 172.104.48.162
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: 🇸🇬 新加坡3|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
-    short-id: '!!str b0af872e'
-  server: 172.104.48.194
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: 🇸🇬 新加坡|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: '!!str b29516da'
-  server: 172.104.186.185
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  flow: ''
-  name: 新加坡2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
-    short-id: '!!str 9360f0d0'
-  server: 172.104.48.162
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 新加坡3|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
-    short-id: '!!str b0af872e'
-  server: 172.104.48.194
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
+  flow: xtls-rprx-vision
   name: 新加坡|@ripaojiedian
-  network: ws
+  network: tcp
   port: 443
   reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: '!!str b29516da'
-  server: 172.104.186.185
-  servername: itunes.apple.com
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: '!!str d775f62d2182fd20'
+  server: 107.149.188.186
+  servername: www.52pk.com
+  skip-cert-verify: true
+  tfo: false
   tls: false
   type: vless
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- name: 🇸🇬SG_1|3.5MB/s
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
-  skip-cert-verify: true
-  sni: jiangjc.pages.dev
-  type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: jiangjc.pages.dev
-    path: /
-- name: 🇸🇬SG_2|2.3MB/s
+  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
+- client-fingerprint: chrome
+  name: 🇸🇬SG_1|2.8MB/s
+  network: tcp
+  port: 443
+  server: 172.104.55.246
+  servername: free.server.darknetlk.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇬SG_2|1.1MB/s
+  network: tcp
+  port: '51283'
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: '!!str fa514b83'
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+  xudp: true
+- name: 🇸🇬SG_3|3.3MB/s
   password: ''
   port: '9090'
-  server: 159.223.41.216
+  server: 128.199.113.85
+  skip-cert-verify: true
+  type: http
+  username: ''
+- name: 🇸🇬SG_4|2.3MB/s
+  password: ''
+  port: '9090'
+  server: 152.42.170.187
   skip-cert-verify: true
   type: http
   username: ''
