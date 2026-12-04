@@ -142,3 +142,18 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- name: 🇯🇵JP_1|3.6MB/s
+  password: J5rM2xL9
+  port: '42000'
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
+- name: 🇯🇵JP_2|2.0MB/s
+  password: ''
+  port: '443'
+  server: fan.571589.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''

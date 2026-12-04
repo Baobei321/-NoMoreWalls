@@ -7,23 +7,6 @@ proxies:
   sni: node.unlocknet.store
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
-  name: 🇩🇪DE_1|1.3MB/s
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-    short-id: '!!str a2c90a606765ae2f'
-  server: main.novaencrypt.com
-  servername: main.novaencrypt.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  xudp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -31,22 +14,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: api.v1.StreamService
-  name: 🇩🇪DE_3|1.1MB/s
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-    short-id: '!!str a2c90a606765ae2f'
-  server: 88.216.211.210
-  servername: main.novaencrypt.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
 - name: DE_speednode_0003
   password: None
   port: 443
@@ -55,3 +22,82 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: DK_speednode_0004
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0005
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪DE_6|3.0MB/s
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: '!!str '
+  server: r9.pythonmakemigreat.wiki
+  servername: assets.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇩🇪DE_7|3.3MB/s
+  network: ws
+  port: '443'
+  server: 204.12.225.226
+  servername: avgobeat.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_8|3.5MB/s
+  network: xhttp
+  port: '443'
+  server: render.com
+  servername: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: ecffe5b3-14b2-4ecf-9fb5-98b9de1bcffd
+  xhttp-opts:
+    host: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+    mode: stream-one
+    path: /
+  xudp: true
+- name: 🇩🇪DE_9|2.6MB/s
+  password: ''
+  port: '443'
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
