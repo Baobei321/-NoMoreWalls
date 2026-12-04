@@ -155,117 +155,23 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_1|1.3MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
-    short-id: '!!str 449f801b009f33f4'
-  server: 83.141.73.90
-  servername: e293c7t.us6.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 🇺🇸US_2|2.7MB/s
-  network: xhttp
-  port: 443
-  server: b.44-09.kdns.fr
-  servername: b.44-09.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9174f62f-cf1a-44b1-a37d-5459ef05880d
-  xhttp-opts:
-    host: b.44-09.kdns.fr
-    mode: auto
-    path: /uTC3KTagamfsnrtXsFALTOG
-- name: 🇺🇸US_3|2.2MB/s
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  type: socks5
-  username: u_rb1dba2
-- name: 🇺🇸US_4|1.9MB/s
-  port: 9443
-  server: 149.102.227.91
+- down: ''
+  fingerprint: ''
+  name: 🇺🇸US_1|3.5MB/s
+  obfs: ''
+  obfs-password: ''
+  password: 367513f0
+  port: '10696'
+  server: 142.249.78.7
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  up: ''
+- name: 🇺🇸US_2|2.8MB/s
+  password: 16955d72-1794-11f0-a035-f23c95b6f51d
+  port: '443'
+  server: 87992eef-te9j40-teq7xb-dnss.fmtdc1.sghuawei.com
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇺🇸US_5|1.6MB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_6|2.8MB/s
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: 🇺🇸US_7|2.0MB/s
-  network: xhttp
-  port: 443
-  server: ddd.5t-5g.kdns.fr
-  servername: ddd.5t-5g.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9174f62f-cf1a-44b1-a37d-5459ef05880d
-  xhttp-opts:
-    host: ddd.5t-5g.kdns.fr
-    mode: auto
-    path: /LajgtoSYLrSRcs0
-- name: 🇺🇸US_8|2.6MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸US_9|2.4MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸US_11|2.0MB/s
-  password: ''
-  port: '9002'
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇺🇸US_12|1.1MB/s
-  password: tta09q3b
-  port: '62000'
-  server: 23.230.200.136
-  skip-cert-verify: true
-  type: socks5
-  username: uqywawrz
-- name: 🇺🇸US_13|2.1MB/s
-  password: ''
-  port: '9002'
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
+  username: 16955d72-1794-11f0-a035-f23c95b6f51d

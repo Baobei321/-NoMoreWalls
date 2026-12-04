@@ -15,8 +15,3 @@ proxies:
   type: vless
   udp: true
   uuid: 9807bb01-3d9c-4c8d-97d9-b91dbada1786
-- name: 🇰🇷KR_1|4.3MB/s
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5

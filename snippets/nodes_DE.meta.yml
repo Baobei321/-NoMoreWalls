@@ -1,12 +1,4 @@
 proxies:
-- name: 🇩🇪  29@exclavevpn
-  password: 6345ee32-7b62-4584-902d-07cfe588a02e
-  port: 25232
-  server: es2b.h1cloud.club
-  skip-cert-verify: true
-  sni: 03e488t.es9.h1clayd.click
-  tls: false
-  type: hysteria2
 - name: 🇩🇪 1@exclavevpn
   password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
   port: 443
@@ -15,6 +7,23 @@ proxies:
   sni: node.unlocknet.store
   tls: false
   type: hysteria2
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: api.v1.StreamService
+  name: 🇩🇪DE_1|1.3MB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
+    short-id: '!!str a2c90a606765ae2f'
+  server: main.novaencrypt.com
+  servername: main.novaencrypt.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  xudp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -22,30 +31,22 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_2|3.3MB/s
-  password: 'null'
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: api.v1.StreamService
+  name: 🇩🇪DE_3|1.1MB/s
+  network: grpc
   port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
+  reality-opts:
+    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
+    short-id: '!!str a2c90a606765ae2f'
+  server: 88.216.211.210
+  servername: main.novaencrypt.com
   tls: true
-  type: http
-  username: 'null'
-- name: DK_speednode_0005
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
+  type: vless
   udp: true
-- name: 🇩🇪DE_4|1.7MB/s
-  password: 'null'
-  port: '9002'
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
 - name: DE_speednode_0003
   password: None
   port: 443
