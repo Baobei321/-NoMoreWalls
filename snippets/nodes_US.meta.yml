@@ -107,3 +107,10 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

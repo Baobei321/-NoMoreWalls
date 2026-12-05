@@ -1,15 +1,1 @@
-proxies:
-- client-fingerprint: firefox
-  name: 🇸🇪SE_1|1.1MB/s
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: '!!str 5d790b096b251cd7'
-  server: 196.196.148.227
-  servername: 6d0d3ct.se5.h1clayd.shop
-  skip-cert-verify: false
-  sni: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+proxies: []

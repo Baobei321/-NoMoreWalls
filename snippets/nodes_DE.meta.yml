@@ -7,13 +7,6 @@ proxies:
   sni: node.unlocknet.store
   tls: false
   type: hysteria2
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: DE_speednode_0003
   password: None
   port: 443
@@ -21,15 +14,4 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: 🇩🇪DE_3|3.1MB/s
-  obfs: salamander
-  obfs-password: 01f5c8f2d10e8cc359a207b56f88295abc59ee0250257b73b4491e6bafaa570c
-  password: mGNjLC25Ma
-  port: 42672
-  server: api.live-weather.cloud
-  servername: api.live-weather.cloud
-  skip-cert-verify: false
-  sni: api.live-weather.cloud
-  type: hysteria2
   udp: true

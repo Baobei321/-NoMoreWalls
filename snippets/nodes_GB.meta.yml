@@ -1,4 +1,17 @@
 proxies:
+- name: 🇬🇧GB_1|1.0MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: eukhost.com
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31

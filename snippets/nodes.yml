@@ -90,9 +90,9 @@ proxies:
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_1|1.6MB/s
+  name: 意大利|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
+  port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
@@ -103,16 +103,29 @@ proxies:
   server: 202.50.253.18
   type: ss
   udp: true
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_1|4.6MB/s
-  network: tcp
-  port: '21583'
-  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  skip-cert-verify: false
-  tls: true
-  type: vmess
+- name: 🇬🇧GB_1|1.0MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: eukhost.com
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
   udp: true
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  xudp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: 🇭🇰HK_1|1.1MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 43651efe.cf.877774.xyz
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images

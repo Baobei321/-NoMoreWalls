@@ -517,9 +517,9 @@ proxies:
   tls: false
   type: hysteria2
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_1|1.6MB/s
+  name: 意大利|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
+  port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
@@ -912,76 +912,39 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_1|4.6MB/s
-  network: tcp
-  port: '21583'
-  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇭🇰HK_1|1.2MB/s
-  password: 0324fbc29561
+- name: 🇬🇧GB_1|1.0MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 5641sdds.df6h451rh.xin
-  servername: images.ctfassets.net
+  server: eukhost.com
   skip-cert-verify: true
-  sni: images.ctfassets.net
-  tls: true
-  type: anytls
-- name: US_speednode_0027
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: 🇭🇰HK_1|1.1MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 172.64.69.89
+  server: 43651efe.cf.877774.xyz
   skip-cert-verify: true
-  tls: true
-  type: http
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
   udp: true
-- name: DE_speednode_0003
-  password: None
-  port: 443
-  server: 149.36.50.1
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- name: 🇭🇰HK_2|2.9MB/s
+  password: admin
+  port: '8899'
+  server: 47.242.19.215
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0014
-  port: 443
-  server: 149.36.51.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: firefox
-  name: 🇸🇪SE_1|1.1MB/s
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: '5d790b096b251cd7'
-  server: 196.196.148.227
-  servername: 6d0d3ct.se5.h1clayd.shop
-  skip-cert-verify: false
-  sni: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 🇩🇪DE_3|3.1MB/s
-  obfs: salamander
-  obfs-password: 01f5c8f2d10e8cc359a207b56f88295abc59ee0250257b73b4491e6bafaa570c
-  password: mGNjLC25Ma
-  port: 42672
-  server: api.live-weather.cloud
-  servername: api.live-weather.cloud
-  skip-cert-verify: false
-  sni: api.live-weather.cloud
-  type: hysteria2
-  udp: true
+  type: socks5
+  username: admin
 - name: BE_speednode_0001
   port: 443
   server: 146.70.123.98
@@ -993,6 +956,14 @@ proxies:
   password: None
   port: 9443
   server: 152.233.16.174
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DE_speednode_0003
+  password: None
+  port: 443
+  server: 149.36.50.1
   skip-cert-verify: true
   tls: true
   type: http
@@ -1043,6 +1014,13 @@ proxies:
 - name: IE_speednode_0010
   port: 443
   server: 18.200.158.139
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0014
+  port: 443
+  server: 149.36.51.129
   skip-cert-verify: true
   tls: true
   type: http
@@ -1143,3 +1121,10 @@ proxies:
   type: vless
   udp: true
   uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
