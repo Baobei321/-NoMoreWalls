@@ -5,13 +5,23 @@ proxies:
   network: tcp
   port: 443
   reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: '!!str bd4d01addd9e9d51'
-  server: 107.149.126.16
-  servername: www.52pk.com
+    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
+    short-id: '!!str 0a8811f9c2090394'
+  server: kd1.kr.fastline0927.com
+  servername: erp.earsheen.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 9807bb01-3d9c-4c8d-97d9-b91dbada1786
+  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+- auth: LYJ3SvPxkqdHy1HvgeJcPfFU
+  name: 韩国2|@ripaojiedian
+  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  port: 443
+  server: kd1.kr.fastline0927.com
+  skip-cert-verify: true
+  sni: kd1.kr.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true

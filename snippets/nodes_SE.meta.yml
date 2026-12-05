@@ -1,16 +1,15 @@
 proxies:
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇸🇪SE_1|1.6MB/s
-  network: tcp
-  port: '443'
+  name: 🇸🇪SE_1|1.1MB/s
+  port: 443
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: '!!str 1c3e8241a8743df9'
-  server: 94.185.83.38
-  servername: key-master-saver.com
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: '!!str 5d790b096b251cd7'
+  server: 196.196.148.227
+  servername: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  sni: 6d0d3ct.se5.h1clayd.shop
   tls: true
   type: vless
   udp: true
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-  xudp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341

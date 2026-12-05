@@ -13,28 +13,23 @@ proxies:
   network: tcp
   port: 443
   reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: '!!str d775f62d2182fd20'
-  server: 107.149.188.186
-  servername: www.52pk.com
+    public-key: 0ff63cqYj-fTKZIwTYYiDecJe94zck8C-eNozU_MtSY
+    short-id: '!!str d52e40c2a77db5ce'
+  server: 156.59.254.122
+  servername: www.apple.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇸🇬SG_1|1.0MB/s
-  port: 51283
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: '!!str fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: false
-  sni: swdist.apple.com
-  tls: true
-  type: vless
+  uuid: 35c12d8c-1bcd-48b1-a0fa-fa49e2bea388
+- auth: UTMHi2CdZDhmWKEeBcdL9r3q
+  name: 新加坡2|@ripaojiedian
+  password: UTMHi2CdZDhmWKEeBcdL9r3q
+  port: 443
+  server: 156.59.254.122
+  skip-cert-verify: true
+  sni: sg.zen.fastline0927.com
+  tls: false
+  type: hysteria2
   udp: true
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7

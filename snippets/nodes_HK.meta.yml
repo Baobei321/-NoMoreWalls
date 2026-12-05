@@ -20,33 +20,43 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
+  name: 香港|@ripaojiedian
+  network: tcp
+  port: 20000
+  reality-opts:
+    public-key: FJSgf63ieakASGl03gZbFtB1pHVG8okvjw-pn-PxTQY
+    short-id: '!!str c41d95f02d4d56df'
+  server: 106.52.219.230
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: d1c0feb6-2823-40cd-a86c-e3ed55e73ff2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: 香港1|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: '!!str c6b71ca78e0b8edf'
-  server: 191.223.39.67
-  servername: www.17173.com
+    public-key: QWNeFVmJBxtOl64IBIAY5o1ism_k7QxxIFvxo3ogoRg
+    short-id: '!!str ad9b6a66314311a0'
+  server: 103.234.53.85
+  servername: www.apple.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 3c986496-0031-48fb-a2dd-8242be04f2c0
+  uuid: 6495846c-991c-4e99-a555-da4f06599c4b
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 香港3|@ripaojiedian
-  network: tcp
+  name: 🇭🇰HK_1|1.2MB/s
+  password: 0324fbc29561
   port: 443
-  reality-opts:
-    public-key: JZmMksHj7k4gItNqXK-VD7-AJFk7t_JbJiBfOC5ZiTg
-    short-id: '!!str ffd2b2c83602c884'
-  server: 107.149.82.48
-  servername: www.17173.com
+  server: 5641sdds.df6h451rh.xin
+  servername: images.ctfassets.net
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 3a424eaf-1f63-4a85-8caf-a903fbb88c22
+  sni: images.ctfassets.net
+  tls: true
+  type: anytls
