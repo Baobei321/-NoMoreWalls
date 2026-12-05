@@ -6,3 +6,28 @@ proxies:
   tls: true
   type: http
   udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇫🇷FR_2|1.2MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: '!!str '
+  server: 9.247.23.186
+  servername: crops-video.download
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  xudp: true
+- fingerprint: ''
+  name: 🇫🇷FR_3|3.7MB/s
+  password: dongtaiwang.com
+  port: '23550'
+  server: ip5.934618.xyz
+  skip-cert-verify: false
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
+  username: dongtaiwang.com

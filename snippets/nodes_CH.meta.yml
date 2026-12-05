@@ -1,1 +1,30 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  name: 🇨🇭CH_1|1.5MB/s
+  port: 443
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: '!!str 8e80a263986b5eac'
+  server: db66aft.ch1.h1clayd.click
+  servername: db66aft.ch1.h1clayd.click
+  skip-cert-verify: false
+  sni: db66aft.ch1.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇨🇭CH_2|2.2MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: '!!str 8e80a263986b5eac'
+  server: db66aft.ch1.h1clayd.click
+  servername: db66aft.ch1.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  xudp: true

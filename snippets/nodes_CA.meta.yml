@@ -1,1 +1,17 @@
-proxies: []
+proxies:
+- name: 🇨🇦237848 | ⚡️Telegram = t.me/S...
+  password: Hy2
+  port: 443
+  server: 66.154.102.29
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tls: false
+  type: hysteria2
+- name: 🇨🇦CA_1|2.5MB/s
+  password: ''
+  port: '9443'
+  server: 198.44.157.19
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''

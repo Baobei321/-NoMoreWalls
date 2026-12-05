@@ -33,3 +33,66 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
+- name: 🇸🇬SG_1|3.2MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 2053
+  server: 62.171.141.237
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: 🇸🇬SG_2|1.8MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 179.43.156.121
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 🇸🇬SG_3|1.7MB/s
+  network: xhttp
+  port: 443
+  server: cdn-genshin-v4-sg.damaoooo.com
+  servername: cdn-genshin-v4-sg.damaoooo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc473a68-a21a-407b-a0d3-35bb204bf26a
+  xhttp-opts:
+    host: cdn-genshin-v4-sg.damaoooo.com
+    mode: auto
+    path: /14fa083f-771a-4b79-82af-e2bc21729dbd
+- name: 🇸🇬SG_4|3.2MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 3456f1.cloudflare.182682.xyz
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: 🇸🇬SG_5|1.1MB/s
+  password: 8ajed28p064z
+  port: '44445'
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-178.171.23.238
