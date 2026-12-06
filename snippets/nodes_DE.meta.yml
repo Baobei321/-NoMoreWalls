@@ -1,15 +1,45 @@
 proxies:
 - client-fingerprint: chrome
-  name: 🇩🇪DE_1|3.6MB/s
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  servername: hk.catxstar.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
+  encryption: none
+  name: 🇩🇪DE_1|2.1MB/s
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
+    short-id: '!!str 8c69d2534718cd95'
+  server: 3e043ex.de40.hopnode.icu
+  servername: 3e043ex.de40.hopnode.icu
   tls: true
-  type: trojan
+  type: vless
   udp: true
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  xhttp-opts:
+    mode: auto
+    path: /9af41b71538f
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_2|1.9MB/s
+  network: tcp
+  port: '9543'
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: '!!str 123abcdf'
+  server: vde.b.qaz.it.com
+  servername: storage.yandexcloud.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1
+  xudp: true
+- name: 🇩🇪DE_3|2.1MB/s
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  port: 443
+  server: 48.102.130.17
+  sni: de2.substituteme.space
+  tls: false
+  type: hysteria2
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -17,12 +47,61 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_3|1.4MB/s
+- name: 🇩🇪DE_5|4.2MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
+- name: DK_speednode_0004
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0005
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_9|2.2MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
+    short-id: '!!str '
+  server: 92.243.74.21
+  servername: gm2.omgcloud.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4887bab-f981-43d3-8d74-43390cc7bc10
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: 🇩🇪DE_10|1.3MB/s
+  obfs: ''
+  obfs-password: ''
+  password: 26a4d668-904e-4fe9-874c-66860c593549
+  port: '443'
+  server: 177.3.221.167
+  skip-cert-verify: true
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  type: hysteria2
+  up: ''
 - name: DE_speednode_0003
   password: None
   port: 443

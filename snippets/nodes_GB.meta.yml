@@ -1,4 +1,29 @@
 proxies:
+- client-fingerprint: chrome
+  name: 🇬🇧GB_1|1.2MB/s
+  password: 5GLNLmNZFM
+  port: '2095'
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- name: 🇬🇧GB_2|2.4MB/s
+  password: ''
+  port: '443'
+  server: 37.120.233.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇬🇧GB_3|2.0MB/s
+  password: ''
+  port: '443'
+  server: 212.102.63.61
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31

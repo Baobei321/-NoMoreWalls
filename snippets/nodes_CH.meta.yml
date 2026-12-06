@@ -1,1 +1,17 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: fbc9077ac9ef
+  name: 🇨🇭CH_1|3.5MB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
+    short-id: '!!str f385d1e19e771e35'
+  server: 188.190.23.120
+  servername: 6484e3g.ch3.nodegate.club
+  tls: true
+  type: vless
+  udp: true
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  xudp: true
