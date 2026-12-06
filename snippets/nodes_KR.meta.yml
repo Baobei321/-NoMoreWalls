@@ -5,30 +5,23 @@ proxies:
   network: tcp
   port: 443
   reality-opts:
-    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
-    short-id: '!!str 0a8811f9c2090394'
-  server: kd1.kr.fastline0927.com
-  servername: erp.earsheen.com
+    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
+    short-id: '!!str eae565feb749662c'
+  server: se1.kr.fastline0927.com
+  servername: www.apple.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
-- auth: LYJ3SvPxkqdHy1HvgeJcPfFU
+  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
+- auth: N9kW-AdFjlHU9gmKKqGa0bxN
   name: 韩国2|@ripaojiedian
-  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  password: N9kW-AdFjlHU9gmKKqGa0bxN
   port: 443
-  server: kd1.kr.fastline0927.com
+  server: se1.kr.fastline0927.com
   skip-cert-verify: true
-  sni: kd1.kr.fastline0927.com
+  sni: se1.kr.fastline0927.com
   tls: false
   type: hysteria2
   udp: true
-- name: 🇰🇷KR_1|1.3MB/s
-  password: ''
-  port: '1090'
-  server: 121.169.46.116
-  skip-cert-verify: true
-  type: socks5
-  username: T2clM0QlM0Q6

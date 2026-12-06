@@ -6,14 +6,3 @@ proxies:
   tls: true
   type: http
   udp: true
-- alpn:
-  - h2
-  client-fingerprint: ios
-  name: 🇬🇧GB_2|1.8MB/s
-  password: 5GLNLmNZFM
-  port: '2095'
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
-  udp: true

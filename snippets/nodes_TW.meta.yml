@@ -1,13 +1,4 @@
 proxies:
-- name: 🇹🇼237762 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: 88cf97ba4f9d4f05f51eda4b551424c7
-  password: 528960151dfb61782dc3b2181dbf572340df6fd233c2a143
-  port: 32443
-  server: 69.8.139.88
-  sni: tw.cyh777.top
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 🇹🇼 台湾2|@ripaojiedian
   password: 0324fbc29561
@@ -17,7 +8,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇹🇼TW_2|1.7MB/s
+- name: 🇹🇼 台湾3|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -26,39 +17,105 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼TW_1|1.9MB/s
+  name: 🇹🇼 台湾|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
-  servername: px.ads.linkedin.com
   skip-cert-verify: true
   sni: px.ads.linkedin.com
-  tls: true
   type: anytls
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 台湾5|@ripaojiedian
+  name: 台湾1|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: '!!str 5524f861c3b5d537'
-  server: sky1.tw.fastline0927.com
+    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
+    short-id: '!!str dd15c2dcc096ae67'
+  server: sky2.tw.fastline0927.com
   servername: www.apple.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
-- auth: YlijfGmWucFyK7CWFSvhzNw9
-  name: 台湾4|@ripaojiedian
-  password: YlijfGmWucFyK7CWFSvhzNw9
+  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇹🇼TW_1|1.8MB/s
+  network: tcp
   port: 443
-  server: sky1.tw.fastline0927.com
+  reality-opts:
+    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
+    short-id: '!!str dabd7ab0701e8e66'
+  server: xw1.tw.fastline0927.com
+  servername: www.hdtou.com
   skip-cert-verify: true
-  sni: sky1.tw.fastline0927.com
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
+- auth: kmFFq58o-3S3CApfRMdeNjnA
+  name: 🇹🇼TW_2|5.3MB/s
+  password: kmFFq58o-3S3CApfRMdeNjnA
+  port: 443
+  server: sky2.tw.fastline0927.com
+  skip-cert-verify: true
+  sni: sky2.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 台湾6|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ildWsvggGwooyfw00t-m-sDbYorhHKZ7ZMFfpPHfxnA
+    short-id: '!!str 6421c05faa2eddd7'
+  server: se1.tw.fastline0927.com
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 9a5548a6-411f-40b0-884f-546e30771741
+- auth: VY9hhRzFmJB5-lsWGx7BZwop
+  name: 台湾7|@ripaojiedian
+  password: VY9hhRzFmJB5-lsWGx7BZwop
+  port: 443
+  server: se1.tw.fastline0927.com
+  skip-cert-verify: true
+  sni: se1.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 台湾8|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
+    short-id: '!!str 7dfc093ffd580612'
+  server: xw600.tw.fastinterbf.com
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
+- auth: APvw2anQUzbMc2SW8xa4dlyC
+  name: 台湾9|@ripaojiedian
+  password: APvw2anQUzbMc2SW8xa4dlyC
+  port: 443
+  server: xw600.tw.fastinterbf.com
+  skip-cert-verify: true
+  sni: xw600.tw.fastinterbf.com
   tls: false
   type: hysteria2
   udp: true
