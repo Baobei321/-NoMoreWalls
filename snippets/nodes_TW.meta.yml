@@ -43,7 +43,7 @@ proxies:
   uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇹🇼TW_1|1.8MB/s
+  name: 台湾5|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -53,12 +53,12 @@ proxies:
   servername: www.hdtou.com
   skip-cert-verify: true
   tfo: false
-  tls: true
+  tls: false
   type: vless
   udp: true
   uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
 - auth: kmFFq58o-3S3CApfRMdeNjnA
-  name: 🇹🇼TW_2|5.3MB/s
+  name: 台湾4|@ripaojiedian
   password: kmFFq58o-3S3CApfRMdeNjnA
   port: 443
   server: sky2.tw.fastline0927.com

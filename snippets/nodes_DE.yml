@@ -1,9 +1,12 @@
 proxies:
-- name: 🇩🇪DE_1|1.7MB/s
+- client-fingerprint: chrome
+  name: 🇩🇪DE_1|3.6MB/s
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
+  servername: hk.catxstar.com
+  skip-cert-verify: false
   sni: hk.catxstar.com
+  tls: true
   type: trojan
   udp: true

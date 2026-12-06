@@ -1,17 +1,1 @@
-proxies:
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇸🇬SG_1|1.1MB/s
-  network: xhttp
-  port: 443
-  server: cdn-genshin-v4-sg.damaoooo.com
-  servername: cdn-genshin-v4-sg.damaoooo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: bc473a68-a21a-407b-a0d3-35bb204bf26a
-  xhttp-opts:
-    host: cdn-genshin-v4-sg.damaoooo.com
-    mode: auto
-    path: /14fa083f-771a-4b79-82af-e2bc21729dbd
+proxies: []

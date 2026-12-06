@@ -25,3 +25,17 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
+- client-fingerprint: firefox
+  name: 🇰🇷KR_1|1.1MB/s
+  network: tcp
+  port: '2053'
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: '!!str c78cf8492031bfb0'
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  xudp: true

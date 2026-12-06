@@ -1,26 +1,15 @@
 proxies:
-- name: 🇩🇪DE_1|1.7MB/s
+- client-fingerprint: chrome
+  name: 🇩🇪DE_1|3.6MB/s
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
+  servername: hk.catxstar.com
+  skip-cert-verify: false
   sni: hk.catxstar.com
+  tls: true
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_2|2.9MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: '!!str 7a0120ca0e48b68d'
-  server: ger10.starmy.store
-  servername: ger10.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -28,48 +17,12 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_4|1.1MB/s
+- name: 🇩🇪DE_3|1.4MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- down: ''
-  fingerprint: ''
-  name: 🇩🇪DE_5|4.6MB/s
-  obfs: ''
-  obfs-password: ''
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: '443'
-  server: 177.3.221.167
-  skip-cert-verify: false
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  type: hysteria2
-  up: ''
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_6|1.7MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: '!!str c47eebaddf019503'
-  server: 179.254.148.55
-  servername: ger4.nfnpx.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  xudp: true
-- name: 🇩🇪DE_7|2.2MB/s
-  password: ''
-  port: '443'
-  server: 54.93.37.151
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
 - name: DE_speednode_0003
   password: None
   port: 443
