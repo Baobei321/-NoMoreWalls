@@ -1,5 +1,5 @@
 proxies:
-- name: 🇩🇪 德国|@ripaojiedian
+- name: 🇩🇪DE_2|2.7MB/s
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: de004.fjolskylduoryggisverndar.com
@@ -7,44 +7,85 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.KvDQvV77EvQhx1fn15OR7zIM7WC4npPojZJv4HRjJQo
-  name: 🇩🇪DE_1|1.2MB/s
-  network: xhttp
-  port: '2083'
-  server: doi.org
-  servername: fnxteam1.hafezsportclub.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: f536315a-16db-445b-ae94-a1f7617f1d6e
-  xhttp-opts:
-    host: xlssx.hafezsportclub.ir
-    mode: auto
-    path: /sslss
-  xudp: true
-- name: 🇩🇪DE_2|1.1MB/s
+- name: 🇩🇪DE_3|3.6MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- down: ''
-  fingerprint: ''
-  name: 🇩🇪DE_4|3.9MB/s
-  obfs: ''
-  obfs-password: ''
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: '443'
-  server: 2.27.41.111
-  servername: de.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-  sni: de.alderfield.apruxdomain.xyz
-  type: hysteria2
+- name: DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-  up: ''
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  name: 🇩🇪DE_6|1.2MB/s
+  port: 443
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: '!!str 755b0495328ac861'
+  server: c3c488t.de27.hopnode.icu
+  servername: c3c488t.de27.hopnode.icu
+  skip-cert-verify: false
+  sni: c3c488t.de27.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_7|3.2MB/s
+  port: 443
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: '!!str 7a0120ca0e48b68d'
+  server: 212.17.225.65
+  servername: ger10.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- name: 🇩🇪DE_8|2.3MB/s
+  password: ''
+  port: '443'
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇩🇪DE_9|2.7MB/s
+  password: ''
+  port: '8443'
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇩🇪DE_10|2.2MB/s
+  password: ''
+  port: '443'
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇩🇪DE_11|2.4MB/s
+  password: ''
+  port: '443'
+  server: 63.180.250.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - name: DE_speednode_0003
   password: None
   port: 443
