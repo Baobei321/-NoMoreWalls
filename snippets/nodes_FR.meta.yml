@@ -9,7 +9,7 @@ proxies:
   sni: 130.49.179.132
   tls: false
   type: hysteria2
-- name: 🇫🇷FR_1|4.1MB/s
+- name: 🇫🇷FR_1|1.1MB/s
   password: dongtaiwang.com
   port: 23550
   server: ip5.934618.xyz
@@ -17,75 +17,10 @@ proxies:
   sni: ip5.934618.xyz
   type: anytls
   udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇫🇷FR_2|2.7MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 104.224.47.81
-  servername: crops-video.download
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇫🇷FR_3|3.0MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: '!!str '
-  server: us-tube-01.kolhoz.fuck-rkn.xyz
-  servername: crops-video.download
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇷FR_4|1.8MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
-    short-id: '!!str 4a6efd81'
-  server: 46.8.220.11
-  servername: tvsportslive.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: ca416814-a49f-4994-8558-b0475df6b217
-  xudp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇫🇷FR_5|1.4MB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.124.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- client-fingerprint: chrome
-  name: 🇫🇷FR_7|1.1MB/s
-  password: 5GLNLmNZFM
-  port: '2083'
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
   udp: true
