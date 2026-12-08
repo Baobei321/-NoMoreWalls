@@ -1,5 +1,5 @@
 proxies:
-- name: 🇬🇧GB_1|1.3MB/s
+- name: 🇬🇧 英国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb002.fjolskylduoryggisverndar.com
@@ -16,23 +16,23 @@ proxies:
   type: anytls
   udp: true
 - alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇬🇧GB_2|3.5MB/s
-  network: ws
+  - h2
+  - ' http/1.1'
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇬🇧GB_1|1.8MB/s
+  network: xhttp
   port: '443'
-  server: uk01a.anyco.vip
-  servername: uk01a.anyco.vip
-  skip-cert-verify: false
+  server: 46.33.9.244
+  servername: net.happ-soft.com
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: /ccLS/fsldse_192.m3u8
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  xhttp-opts:
+    host: net.happ-soft.com
+    mode: stream-up
+    path: /assets/v2/push/imuDlbSfrJ
   xudp: true
 - name: GB_speednode_0008
   port: 443

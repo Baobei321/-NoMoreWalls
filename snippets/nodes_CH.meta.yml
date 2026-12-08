@@ -1,18 +1,1 @@
-proxies:
-- client-fingerprint: firefox
-  name: 🇨🇭CH_1|1.4MB/s
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
-    short-id: '!!str c898929c408fec52'
-  server: e3b2d8x.ch1.h1clayd.click
-  servername: e3b2d8x.ch1.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  xhttp-opts:
-    host: e3b2d8x.ch1.h1clayd.click
-    mode: auto
-    path: /958588e311e6
+proxies: []

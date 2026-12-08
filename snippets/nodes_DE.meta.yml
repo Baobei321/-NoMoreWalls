@@ -1,5 +1,5 @@
 proxies:
-- name: 🇩🇪DE_2|2.7MB/s
+- name: 🇩🇪 德国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: de004.fjolskylduoryggisverndar.com
@@ -7,85 +7,18 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇩🇪DE_3|3.6MB/s
-  port: 443
-  server: 172.64.68.89
+- alpn:
+  - h3
+  auth: 3ixaw517cxml1y9v
+  name: 🇩🇪DE_1|1.0MB/s
+  obfs: salamander
+  obfs-password: dk2hvmwv6shbvzji
+  password: 3ixaw517cxml1y9v
+  port: 31506
+  server: credit.last-man-app.tokenized.name
   skip-cert-verify: true
-  tls: true
-  type: http
-- name: DK_speednode_0006
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: firefox
-  name: 🇩🇪DE_6|1.2MB/s
-  port: 443
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: '!!str 755b0495328ac861'
-  server: c3c488t.de27.hopnode.icu
-  servername: c3c488t.de27.hopnode.icu
-  skip-cert-verify: false
-  sni: c3c488t.de27.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_7|3.2MB/s
-  port: 443
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: '!!str 7a0120ca0e48b68d'
-  server: 212.17.225.65
-  servername: ger10.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 🇩🇪DE_8|2.3MB/s
-  password: ''
-  port: '443'
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇩🇪DE_9|2.7MB/s
-  password: ''
-  port: '8443'
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇩🇪DE_10|2.2MB/s
-  password: ''
-  port: '443'
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇩🇪DE_11|2.4MB/s
-  password: ''
-  port: '443'
-  server: 63.180.250.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
+  sni: credit.last-man-app.tokenized.name
+  type: hysteria2
 - name: DE_speednode_0003
   password: None
   port: 443
@@ -93,4 +26,15 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- name: 🇩🇪DE_3|3.2MB/s
+  obfs: salamander
+  obfs-password: sKt8jyHeuoAfPlYZqNqULtZAknPZatHF
+  password: /ePbb0p3SYbaNNNHIaV+f9jineCeAv0h
+  port: 8444
+  server: n-eu-kdcs.cedarloopsync.com
+  servername: n-eu-kdcs.cedarloopsync.com
+  skip-cert-verify: false
+  sni: n-eu-kdcs.cedarloopsync.com
+  type: hysteria2
   udp: true

@@ -47,22 +47,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: 🇺🇸US_5|1.8MB/s
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us014.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us014.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 🇺🇸 美国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us010.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
@@ -97,167 +81,36 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- client-fingerprint: firefox
-  name: 🇺🇸US_14|2.2MB/s
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: As5kWhMXpqDbl6FEf6iGL5Skeo8N68EVgckT02znJ2o
-    short-id: '!!str 62f4400ff6404d9b'
-  server: 153.52.85.204
-  servername: 9143b4x.us17.nodegate.club
-  tls: true
-  type: vless
-  udp: true
-  uuid: 618f55cd-951d-411e-aa0f-ef8adc64930b
-  xhttp-opts:
-    mode: auto
-    path: /d311ecf4484d
-  xudp: true
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: 🇺🇸US_2|4.7MB/s
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: 🇺🇸US_3|4.4MB/s
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇺🇸US_4|1.2MB/s
+  name: 🇺🇸US_1|1.0MB/s
   password: dongtaiwang.com
-  port: 20022
-  server: 137.175.82.41
+  port: 11008
+  server: 38.6.222.132
   servername: bing.com
   skip-cert-verify: true
   sni: bing.com
   tls: true
   type: hysteria
   up: '11'
-- name: 🇺🇸US_6|2.0MB/s
-  port: 443
-  server: 68.235.56.51
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_7|3.2MB/s
-  password: ''
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 🇺🇸US_8|2.8MB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-- fingerprint: ''
-  name: 🇺🇸US_10|1.7MB/s
-  password: 0324fbc29561
-  port: '443'
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-  username: 0324fbc29561
-- name: 🇺🇸US_11|2.1MB/s
-  password: 75bPoRcB
-  port: '62000'
-  server: 216.132.114.27
-  skip-cert-verify: true
-  type: socks5
-  username: JzufiJ62
 - down: ''
   fingerprint: ''
-  name: 🇺🇸US_12|3.5MB/s
+  name: 🇺🇸US_2|1.6MB/s
   obfs: ''
   obfs-password: ''
   password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
-  port: '443'
+  port: 443
   server: 84.32.54.215
   skip-cert-verify: false
   sni: hy-us-102-154.w-mebel.pro
   type: hysteria2
   up: ''
-- name: 🇺🇸US_13|4.0MB/s
-  network: ws
-  port: '2095'
-  server: cloudflare-dns.com
-  type: vless
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  ws-opts:
-    headers:
-      Host: openapi.letmeshow.dpdns.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.106 Safari/537.36
-    path: /
-  xudp: true
-- name: 🇺🇸US_15|1.5MB/s
-  password: vq3kipkntxv7
-  port: '44445'
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-158.46.212.215
-- name: 🇺🇸US_16|1.4MB/s
-  password: bpgraj9z921o
-  port: '44445'
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-158.46.198.73
-- name: 🇺🇸US_17|1.1MB/s
-  password: 8ad5eunh3y35
-  port: '44445'
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-64.49.174.162
-- name: 🇺🇸US_18|1.3MB/s
-  password: mrlo2mp61vrn
-  port: '44445'
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-31.204.16.249
