@@ -39,3 +39,51 @@ proxies:
     headers:
       Host: senflarelink-node-ze0qm5.pages.dev
     path: '%2F'
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK_1|3.4MB/s
+  network: ws
+  port: 666
+  server: 0:0:0:0:0:ffff:8d0b:9561
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers: {}
+    path: /tg@rootface
+  xudp: true
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇭🇰HK_2|1.7MB/s
+  port: 47396
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: '!!str fa514b83'
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  skip-cert-verify: false
+  sni: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+- client-fingerprint: chrome
+  name: 🇭🇰HK_3|2.8MB/s
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  servername: images.ctfassets.net
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  tls: true
+  type: anytls
+- name: 🇭🇰HK_4|1.3MB/s
+  password: x
+  port: '7143'
+  server: by-us-fmt-5-edge-1.bringyour.com
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 06H2RK9LSBV6PMHB1L9KDKE4EDU770FTR63V50NR9J1J9AF9TN17NHCP24

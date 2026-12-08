@@ -1,5 +1,5 @@
 proxies:
-- name: 🇩🇪 德国|@ripaojiedian
+- name: 🇩🇪DE_3|1.8MB/s
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: de004.fjolskylduoryggisverndar.com
@@ -7,18 +7,31 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- alpn:
-  - h3
-  auth: 3ixaw517cxml1y9v
-  name: 🇩🇪DE_1|1.0MB/s
-  obfs: salamander
-  obfs-password: dk2hvmwv6shbvzji
-  password: 3ixaw517cxml1y9v
-  port: 31506
-  server: credit.last-man-app.tokenized.name
-  skip-cert-verify: true
-  sni: credit.last-man-app.tokenized.name
-  type: hysteria2
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_1|3.9MB/s
+  network: tcp
+  port: '8443'
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: '!!str 10e6b484e4ec'
+  server: leviko-de2021.shopingggg.ir
+  servername: www.github.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  xudp: true
+- encryption: mlkem768x25519plus.native.0rtt.xjO5lir0vybEg8T7UJ5rwJJygMeRcfDAqC9Pp3C0WCg
+  name: 🇩🇪DE_2|2.6MB/s
+  network: tcp
+  port: '48544'
+  server: 91.98.97.161
+  type: vless
+  udp: true
+  uuid: edc2eab1-0fd6-4d8c-948e-37a4348ee2e4
+  xudp: true
 - name: DE_speednode_0003
   password: None
   port: 443
@@ -27,14 +40,64 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_3|3.2MB/s
-  obfs: salamander
-  obfs-password: sKt8jyHeuoAfPlYZqNqULtZAknPZatHF
-  password: /ePbb0p3SYbaNNNHIaV+f9jineCeAv0h
-  port: 8444
-  server: n-eu-kdcs.cedarloopsync.com
-  servername: n-eu-kdcs.cedarloopsync.com
-  skip-cert-verify: false
-  sni: n-eu-kdcs.cedarloopsync.com
-  type: hysteria2
+- name: DK_speednode_0004
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
+- name: DK_speednode_0005
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: ios
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_7|1.1MB/s
+  network: tcp
+  port: '19482'
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: '!!str fa514b83'
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
+  xudp: true
+- client-fingerprint: firefox
+  name: 🇩🇪DE_8|2.8MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: xHVXc6expS0bsOsNYMin0j4ekHlc0q5OgDomyfS8_3o
+    short-id: '!!str 648577679a36897d'
+  server: a3196936.de36.h1clayd.shop
+  servername: a3196936.de36.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: e5d459ef-25e2-41dd-a831-99952c9f5805
+  xudp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+  name: 🇩🇪DE_9|3.1MB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: '!!str 54a479e84023e8c0'
+  server: 89.150.40.253
+  servername: c2a3fcg.de27.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  xudp: true

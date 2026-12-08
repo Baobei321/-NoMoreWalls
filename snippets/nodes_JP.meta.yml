@@ -141,3 +141,17 @@ proxies:
     headers:
       Host: senflarelink-node-4ov84o.pages.dev
     path: '%2F'
+- name: 🇯🇵JP_1|3.7MB/s
+  password: J5rM2xL9
+  port: '42000'
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
+- name: 🇯🇵JP_2|3.5MB/s
+  password: EGJDy5Kg
+  port: '42000'
+  server: 103.248.150.50
+  skip-cert-verify: true
+  type: socks5
+  username: paZFN3JA

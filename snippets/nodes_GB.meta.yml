@@ -15,25 +15,6 @@ proxies:
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- alpn:
-  - h2
-  - ' http/1.1'
-  client-fingerprint: firefox
-  encryption: none
-  name: 🇬🇧GB_1|1.8MB/s
-  network: xhttp
-  port: '443'
-  server: 46.33.9.244
-  servername: net.happ-soft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  xhttp-opts:
-    host: net.happ-soft.com
-    mode: stream-up
-    path: /assets/v2/push/imuDlbSfrJ
-  xudp: true
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31
