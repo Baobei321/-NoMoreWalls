@@ -1,39 +1,8 @@
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇸🇪SE_1|1.1MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-    short-id: '!!str 227f99523234d6c5'
-  server: 212.2.36.103
-  servername: aa4de5t.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
-  xudp: true
-- name: 🇸🇪SE_2|2.2MB/s
+- name: 🇸🇪SE_1|1.9MB/s
   port: 443
-  server: 149.50.216.65
+  server: 146.70.242.130
   skip-cert-verify: true
+  sni: 146.70.242.130
   tls: true
   type: http
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
-  name: 🇸🇪SE_3|1.5MB/s
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
-    short-id: '!!str d1a124bd123d6fd6'
-  server: 88.216.130.52
-  servername: cloud.on3ok.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  xudp: true

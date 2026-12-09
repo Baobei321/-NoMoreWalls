@@ -1,15 +1,1 @@
-proxies:
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇺🇸US_3|3.1MB/s
-  network: tcp
-  port: '443'
-  server: 172.236.252.162
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
-  xudp: true
+proxies: []

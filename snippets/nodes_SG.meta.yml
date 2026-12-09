@@ -14,26 +14,4 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 🇸🇬SG_1|1.5MB/s
-  port: 51283
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: '!!str fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: false
-  sni: swdist.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
-- name: 🇸🇬SG_2|1.5MB/s
-  password: c0a34a
-  port: '62000'
-  server: 66.80.2.252
-  skip-cert-verify: true
-  type: socks5
-  username: usereb7d
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
