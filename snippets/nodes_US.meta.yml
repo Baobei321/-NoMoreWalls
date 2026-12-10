@@ -1,5 +1,11 @@
 proxies:
-- name: '@meliproxyy'
+- name: 🇺🇸9@exclavevpn
+  password: 106a7dd1-8701-4016-82fb-eb75226390ff
+  port: 443
+  server: img.chesslore.wiki
+  tls: false
+  type: hysteria2
+- name: '@V2ray_Alpha🫑 5'
   obfs: salamander
   obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
   password: 2c11e026-9a44-47f4-9232-712c7a5288ce
@@ -78,6 +84,26 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
+  name: 🇺🇸 美国2|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: '!!str 51ecfe9e'
+  server: 172.236.241.130
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
   network: ws
@@ -128,11 +154,311 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 🇺🇸US_1|1.3MB/s
-  password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
+- client-fingerprint: chrome
+  flow: ''
+  name: 美国2|@ripaojiedian
+  network: ws
   port: 443
-  server: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
-  sni: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: '!!str 51ecfe9e'
+  server: 172.236.241.130
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_1|1.8MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 176.126.122.121
+  servername: worldoftanks.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fdf5c52a-eee3-4944-8fe6-57f5b6ab413e
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_2|1.3MB/s
+  network: xhttp
+  port: 443
+  server: f8.w-2.de5.net
+  servername: f8.w-2.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: f8.w-2.de5.net
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_3|3.4MB/s
+  network: tcp
+  port: 37363
+  reality-opts:
+    public-key: 7ZoIIHoMoH_hhPIOQcHC9hwYc7S_m5caK-rpDXmhY2g
+    short-id: '!!str d0dc35bffc929a'
+  server: yydsnwhgwlsgxjp.jiedddym.com
+  servername: fastcdn.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_4|1.2MB/s
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    short-id: '!!str '
+  server: homestead-walloping.sports-streams.org
+  servername: game.worldoftanks.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c5ab62e5-da02-4342-a0e8-53f1759950f8
+  xhttp-opts:
+    host: game.worldoftanks.com
+    mode: auto
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_5|2.3MB/s
+  network: ws
+  port: '443'
+  server: 185.18.250.245
+  servername: edu.ruangguru.com.r3xxe.eu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
+  ws-opts:
+    headers:
+      Host: edu.ruangguru.com.r3xxe.eu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.89 Safari/537.36
+    path: /nl-tw
+  xudp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_6|1.0MB/s
+  port: 11008
+  server: 38.6.222.132
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- name: 🇺🇸US_7|1.4MB/s|K001-260618
+  password: None
+  port: 9443
+  server: 149.88.21.140
+  skip-cert-verify: true
+  sub_tag: K001-260618
   tls: true
   type: http
-  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+  name: 🇺🇸US_8|1.7MB/s
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: '!!str 28b99a1914c6d218'
+  server: 196.196.148.234
+  servername: a67a39g.us12.safetunn.shop
+  tls: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  x-toolall-mihomo: true
+- name: 🇺🇸US_9|2.3MB/s
+  password: ''
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- client-fingerprint: edge
+  encryption: none
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+  name: 🇺🇸US_10|1.2MB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: '!!str bd8f712209a9c283'
+  server: 153.56.230.6
+  servername: 0592efg.us8.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_11|2.4MB/s
+  network: ws
+  port: '443'
+  server: 172.66.0.225
+  servername: vp58.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp58.cc.cd
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/70.0.3538.102 Safari/537.36
+    path: /Telegram🇨🇳 @VPNine1
+  xudp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_12|1.0MB/s
+  password: dongtaiwang.com
+  port: 11008
+  server: 38.6.222.132
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- client-fingerprint: firefox
+  name: 🇺🇸US_13|2.6MB/s
+  network: ws
+  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  port: '443'
+  server: us02.node.qixi.best
+  skip-cert-verify: false
+  sni: us02.node.qixi.best
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /download
+- client-fingerprint: firefox
+  encryption: none
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+  name: 🇺🇸US_16|1.0MB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: '!!str 28b99a1914c6d218'
+  server: a67a39g.us12.safetunn.shop
+  servername: a67a39g.us12.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_15|1.5MB/s
+  network: ws
+  port: '443'
+  server: cdn1.salamfox.ir
+  servername: cdn1.salamfox.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5eae7479-a9e0-46e7-af35-0bf270fcf92b
+  ws-opts:
+    headers:
+      Host: cdn1.salamfox.ir
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.94 Safari/537.36
+    path: /5eae7479-a9e0-46e7-af35-0bf270fcf92b
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_17|1016KB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: '!!str 0fce982486ad9e62'
+  server: 8cc3e3t.us12.safetunn.shop
+  servername: 8cc3e3t.us12.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_18|1.0MB/s
+  network: ws
+  port: '8443'
+  server: 104.17.130.249
+  servername: senflarelink-node-wj1gsa.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/63.0.3239.132 Safari/537.36
+    path: /flow=fp=chrome
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_19|1.2MB/s
+  network: ws
+  port: '443'
+  server: dmit-relay.pages.dev
+  servername: dmit-relay.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5480ef3e-db06-4874-99a5-a6aac28ac00a
+  ws-opts:
+    headers:
+      Host: dmit-relay.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/55.0.2883.87 Safari/537.36
+    path: /ws-dmit-alt
+  xudp: true
+- name: 🇺🇸US_20|1.1MB/s
+  password: ''
+  port: '443'
+  server: 121.127.34.82
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸US_21|2.4MB/s
+  password: 'null'
+  port: '9002'
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'

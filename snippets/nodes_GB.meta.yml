@@ -6,3 +6,36 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🇬🇧GB_2|2.3MB/s|P002-260618
+  password: None
+  port: 443
+  server: 37.120.233.50
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇬🇧GB_3|2.6MB/s|R002-260618
+  port: 9443
+  server: 84.17.50.214
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇬🇧GB_4|1.3MB/s
+  password: x
+  port: 7149
+  server: by-us-fmt-5-edge-7.bringyour.com
+  tls: true
+  type: http
+  username: 06H2VJUU1I4I0PPGGQSJHQD80TTRVJ4OREUVIFQBT64F4RERTBL1A805C8
+- name: 🇬🇧GB_5|1007KB/s
+  password: x
+  port: 7125
+  server: fireside.bringyour.com
+  tls: true
+  type: http
+  username: 06H2R66H334S0RS1K8DRTDAS0GO9IQ75NQKBRLMONPADNDLQBDJ50C16D0

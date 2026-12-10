@@ -1,14 +1,21 @@
 proxies:
-- name: AhmadV2ray 🇫🇷
-  obfs: salamander
-  obfs-password: dh3z8n838utg9hi7
-  password: k2y7esks2d8om6bf
-  port: 443
-  server: 130.49.179.132
-  skip-cert-verify: false
-  sni: 130.49.179.132
-  tls: false
-  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇫🇷FR_1|3.9MB/s
+  network: ws
+  port: '8443'
+  server: 23.88.97.94
+  servername: senflarelink-node-wj1gsa.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/37.0.2062.120 Safari/537.36
+    path: /flow=fp=chromefp=chrome
+  xudp: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

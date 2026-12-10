@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   encryption: none
-  name: 🇨🇭CH_1|1.0MB/s
+  name: 🇨🇭CH_2|1.6MB/s
   network: xhttp
   port: '443'
   reality-opts:
@@ -13,6 +13,7 @@ proxies:
   type: vless
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  x-toolall-mihomo: true
   xhttp-opts:
     path: /958588e311e6
   xudp: true

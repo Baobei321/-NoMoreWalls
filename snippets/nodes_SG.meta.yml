@@ -1,17 +1,25 @@
 proxies:
+- name: 🇸🇬SG-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.179.83.132
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 新加坡|@ripaojiedian
   network: tcp
-  port: 443
+  port: 46977
   reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: '!!str d775f62d2182fd20'
-  server: 107.149.188.123
-  servername: www.17173.com
+    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
+    short-id: '!!str '
+  server: 156.245.144.61
+  servername: www.amazon.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
+  uuid: 00c97b16-a2a2-4ed8-be63-67ca6a6163d4
