@@ -1,16 +1,1 @@
-proxies:
-- client-fingerprint: firefox
-  name: 🇺🇸US_13|2.6MB/s
-  network: ws
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
-  port: '443'
-  server: us02.node.qixi.best
-  skip-cert-verify: false
-  sni: us02.node.qixi.best
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
-    path: /download
+proxies: []

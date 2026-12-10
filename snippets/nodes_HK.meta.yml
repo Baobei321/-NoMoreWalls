@@ -35,7 +35,7 @@ proxies:
   uuid: 9b8257a5-78d3-47af-9aeb-e7c187fead82
 - client-fingerprint: chrome
   flow: ''
-  name: 🇭🇰HK_2|1.8MB/s
+  name: 香港1|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -45,21 +45,14 @@ proxies:
   servername: hk01.nube.mirrorspeed.com
   skip-cert-verify: true
   tfo: false
-  tls: true
+  tls: false
   type: vless
   udp: true
   uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
-- name: 🇭🇰HK_1|1.2MB/s
-  password: x
-  port: 7131
-  server: by-us-fmt-5-edge-7.bringyour.com
-  tls: true
-  type: http
-  username: 06H4KQ6CI2L9T3P46R7P48GMD3HO5RFIO87I7VQN2H5TIFP9GM4ECSGCFS
 - client-fingerprint: ios
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇭🇰HK_3|3.5MB/s
+  name: 🇭🇰HK_1|1.5MB/s
   network: tcp
   port: '47396'
   reality-opts:
@@ -71,20 +64,4 @@ proxies:
   type: vless
   udp: true
   uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  xudp: true
-- client-fingerprint: ios
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰HK_4|1.4MB/s
-  network: tcp
-  port: '47396'
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: '!!str fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
   xudp: true

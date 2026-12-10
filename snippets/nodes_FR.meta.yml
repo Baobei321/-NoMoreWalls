@@ -1,21 +1,4 @@
 proxies:
-- client-fingerprint: chrome
-  name: 🇫🇷FR_1|3.9MB/s
-  network: ws
-  port: '8443'
-  server: 23.88.97.94
-  servername: senflarelink-node-wj1gsa.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-wj1gsa.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/37.0.2062.120 Safari/537.36
-    path: /flow=fp=chromefp=chrome
-  xudp: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

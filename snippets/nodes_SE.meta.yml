@@ -1,8 +1,17 @@
 proxies:
-- name: 🇸🇪SE_1|2.7MB/s
-  port: 443
-  server: 146.70.242.130
-  skip-cert-verify: true
-  sni: 146.70.242.130
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇪SE_1|1.3MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+    short-id: '!!str '
+  server: 136.148.219.215
+  servername: samtalsrum.mooo.com
   tls: true
-  type: http
+  type: vless
+  udp: true
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+  xudp: true

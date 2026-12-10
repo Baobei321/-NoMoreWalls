@@ -23,11 +23,3 @@ proxies:
   type: vless
   udp: true
   uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
-- name: 🇰🇷KR_1|1.2MB/s
-  password: x
-  port: 7167
-  server: by-us-fmt-5-edge-1.bringyour.com
-  sni: by-us-fmt-5-edge-1.bringyour.com
-  tls: true
-  type: http
-  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO

@@ -117,20 +117,3 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- client-fingerprint: chrome
-  name: 🇯🇵JP_1|1.1MB/s
-  network: ws
-  port: '2083'
-  server: 172.64.229.177
-  servername: 1-5l3.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  ws-opts:
-    headers:
-      Host: 1-5l3.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
-    path: /
-  xudp: true
