@@ -99,13 +99,6 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: 日本2|@ripaojiedian
-  password: '123456'
-  port: 5555
-  server: 8.216.8.135
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: 🇮🇹IT_1|1022KB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'

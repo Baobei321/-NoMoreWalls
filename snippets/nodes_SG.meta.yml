@@ -11,15 +11,25 @@ proxies:
   flow: xtls-rprx-vision
   name: 新加坡|@ripaojiedian
   network: tcp
-  port: 46977
+  port: 443
   reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-    short-id: '!!str '
-  server: 156.245.144.61
-  servername: www.amazon.com
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: '!!str d775f62d2182fd20'
+  server: 107.149.188.172
+  servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 00c97b16-a2a2-4ed8-be63-67ca6a6163d4
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+- auth: WYkP20f6ry2XbFsvQV1T4PPR
+  name: 新加坡2|@ripaojiedian
+  password: WYkP20f6ry2XbFsvQV1T4PPR
+  port: 50000
+  server: 13.214.136.57
+  skip-cert-verify: true
+  sni: sg-transit-2.nebulacloud.win
+  tls: false
+  type: hysteria2
+  udp: true

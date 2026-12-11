@@ -25,30 +25,14 @@ proxies:
   reality-opts:
     public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
     short-id: '!!str c6b71ca78e0b8edf'
-  server: 191.223.39.194
+  server: 191.223.39.246
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 9b8257a5-78d3-47af-9aeb-e7c187fead82
-- client-fingerprint: chrome
-  flow: ''
-  name: 香港1|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
-    short-id: '!!str 644b6810b537edec'
-  server: hk01.nube.mirrorspeed.com
-  servername: hk01.nube.mirrorspeed.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+  uuid: 16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6
 - client-fingerprint: ios
   encryption: none
   flow: xtls-rprx-vision

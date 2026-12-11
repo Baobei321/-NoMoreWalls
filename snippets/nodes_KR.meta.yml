@@ -15,11 +15,11 @@ proxies:
   reality-opts:
     public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
     short-id: '!!str bd4d01addd9e9d51'
-  server: 107.149.126.46
+  server: 107.149.126.52
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
