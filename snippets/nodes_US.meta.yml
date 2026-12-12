@@ -5,16 +5,6 @@ proxies:
   server: img.chesslore.wiki
   tls: false
   type: hysteria2
-- name: '@V2ray_Alpha🫑 5'
-  obfs: salamander
-  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
-  skip-cert-verify: false
-  sni: portal-702s5.tokmods.top
-  tls: false
-  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443

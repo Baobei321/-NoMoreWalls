@@ -1,4 +1,20 @@
 proxies:
+- name: 🇯🇵 11@exclavevpn
+  password: FuxeHy2_2026Pass
+  port: 443
+  server: 38.207.136.9
+  skip-cert-verify: true
+  sni: jp.fuxe-source.top
+  tls: false
+  type: hysteria2
+- name: 🇯🇵 10@exclavevpn
+  password: ae0bdd0d-4269-40df-a263-d3bbebb21ab0
+  port: 3488
+  server: 135.149.36.252
+  skip-cert-verify: true
+  sni: admin.blob.core.windows.net
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 🇯🇵 日本3|@ripaojiedian
   network: ws
