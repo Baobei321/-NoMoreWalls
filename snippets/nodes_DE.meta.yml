@@ -1,4 +1,12 @@
 proxies:
+- name: 🇩🇪12@exclavevpn
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.83.219
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89

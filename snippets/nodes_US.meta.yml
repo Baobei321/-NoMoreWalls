@@ -1,16 +1,18 @@
 proxies:
-- name: 🇺🇸9@exclavevpn
-  password: 106a7dd1-8701-4016-82fb-eb75226390ff
-  port: 443
-  server: img.chesslore.wiki
-  tls: false
-  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
   skip-cert-verify: true
   sni: vk.com
+  tls: false
+  type: hysteria2
+- name: 👁71@oneclickvpnkeys
+  password: gf1
+  port: 443
+  server: 66.94.121.46
+  skip-cert-verify: true
+  sni: 66.94.121.46
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
