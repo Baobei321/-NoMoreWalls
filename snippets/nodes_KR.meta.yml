@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 韩国|@ripaojiedian
+  name: 🇰🇷 韩国|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -11,7 +11,20 @@ proxies:
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 韩国|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: '!!str bd4d01addd9e9d51'
+  server: 107.149.126.23
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e

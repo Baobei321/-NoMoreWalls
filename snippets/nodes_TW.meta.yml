@@ -36,6 +36,19 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
+  name: 台湾4|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: '!!str 664f6c2dcbea3b3d'
+  server: 104.192.82.14
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: 47a3fa93-16a5-4134-bb22-c3ce7a2a9205
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: TW_speednode_0026
   network: tcp
   port: 47396
