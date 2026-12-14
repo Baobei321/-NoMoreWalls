@@ -1,20 +1,22 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: '!!str bd4d01addd9e9d51'
-  server: 107.149.126.52
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
+- name: 'A - 🇰🇷 KR 01 TG: @nodpai'
+  network: ws
+  port: 8880
+  server: 108.162.196.30
   type: vless
-  udp: true
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime59.workers.dev
+- name: 'A - 🇰🇷 KR 02 TG: @nodpai'
+  network: ws
+  port: 8880
+  server: 72.167.230.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime51.workers.dev
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 韩国|@ripaojiedian
@@ -25,6 +27,9 @@ proxies:
     short-id: '!!str bd4d01addd9e9d51'
   server: 107.149.126.23
   servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
   tls: false
   type: vless
+  udp: true
   uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
