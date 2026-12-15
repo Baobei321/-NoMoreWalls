@@ -1,22 +1,4 @@
 proxies:
-- name: 'A - 🇰🇷 KR 01 TG: @nodpai'
-  network: ws
-  port: 8880
-  server: 108.162.196.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime59.workers.dev
-- name: 'A - 🇰🇷 KR 02 TG: @nodpai'
-  network: ws
-  port: 8880
-  server: 72.167.230.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime51.workers.dev
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 韩国|@ripaojiedian
@@ -25,7 +7,7 @@ proxies:
   reality-opts:
     public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
     short-id: '!!str bd4d01addd9e9d51'
-  server: 107.149.126.23
+  server: 107.149.126.53
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
@@ -33,3 +15,12 @@ proxies:
   type: vless
   udp: true
   uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
+- name: 韩国2|@ripaojiedian
+  network: tcp
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true

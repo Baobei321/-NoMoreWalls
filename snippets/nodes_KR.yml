@@ -1,1 +1,10 @@
-proxies: []
+proxies:
+- name: 韩国2|@ripaojiedian
+  network: tcp
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
