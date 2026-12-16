@@ -1,11 +1,4 @@
 proxies:
-- name: 🇯🇵 13@exclavevpn
-  password: Qgzr9bt3Mk1I7JBPePZa1Q==
-  port: 16888
-  server: 8.209.253.145
-  sni: 8.209.253.145
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 🇯🇵 日本3|@ripaojiedian
   network: ws
@@ -87,22 +80,6 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 日本|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: '!!str 8cba9f8699227340'
-  server: 107.148.1.36
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: d965e537-4647-4861-8e1e-186c8361c78d
-- client-fingerprint: chrome
   name: 🇯🇵 日本5|@ripaojiedian
   network: ws
   port: 443
@@ -117,6 +94,26 @@ proxies:
   type: vless
   udp: true
   uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: 🇯🇵 日本|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: '!!str 04bc2d25'
+  server: 139.162.91.235
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -203,6 +200,23 @@ proxies:
   tls: false
   type: vless
   uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- client-fingerprint: chrome
+  flow: ''
+  name: 日本|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: '!!str 04bc2d25'
+  server: 139.162.91.235
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
   ws-opts:
     headers:
       Host: itunes.apple.com

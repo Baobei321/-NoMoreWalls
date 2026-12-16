@@ -5,41 +5,10 @@ proxies:
   password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
   port: 443
   server: hhhhh.apruxdomain.lol
+  skip-cert-verify: true
   sni: hhhhh.apruxdomain.lol
   tls: false
   type: hysteria2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 德国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: '!!str a7eaa85e1caf87f3'
-  server: 78.47.57.251
-  servername: www.asus.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 德国2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: '!!str 158e0d07275f5969'
-  server: 91.98.98.152
-  servername: www.asus.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89

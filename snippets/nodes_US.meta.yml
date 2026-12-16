@@ -87,22 +87,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 美国4|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
-    short-id: '!!str f79125b987dc2e81'
-  server: 5.161.29.23
-  servername: www.python.org
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
