@@ -142,14 +142,6 @@ proxies:
   sni: hys25.aidating.am
   tls: false
   type: hysteria2
-- name: '@VPsave'
-  password: 4afd4e1b1b0edd429b10d800a1cf64a7
-  port: 8443
-  server: 47.89.232.46
-  skip-cert-verify: true
-  sni: hysteria2.local
-  tls: false
-  type: hysteria2
 - name: Telegram:@v2rayng3
   obfs: salamander
   obfs-password: uw9b2qq5rx
@@ -186,13 +178,6 @@ proxies:
   server: 128.254.186.163
   skip-cert-verify: true
   sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: 📤11@oneclickvpnkeys
-  password: 956be5ef-acf8-4597-8277-f503293df5be
-  port: 54183
-  server: 189.74.114.170
-  sni: api.willowferry.top
   tls: false
   type: hysteria2
 - name: 🚹100@v2ray_configs_pools
@@ -341,21 +326,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: 📤2@oneclickvpnkeys
-  password: ce72a1ed-d74d-4e2c-9114-9633760a18a8
-  port: 54183
-  server: 189.74.114.201
-  sni: api.willowferry.top
-  tls: false
-  type: hysteria2
 - name: '@OutlineReleasedKey #3'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: 217.60.94.247
-  sni: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #4'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
@@ -363,10 +334,17 @@ proxies:
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #5'
+- name: '@OutlineReleasedKey #4'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey #5'
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: promo.betust.net
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: '@OutlineReleasedKey #6'
@@ -374,14 +352,16 @@ proxies:
   port: 443
   server: promo.betust.net
   skip-cert-verify: true
+  sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #7'
-  password: d4ca9415f0eac7897472e1e5b86d2e96
+- alpn:
+  - h3
+  name: '@OutlineReleasedKey #7'
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
-  server: promo.betust.net
-  skip-cert-verify: true
-  sni: promo.betust.net
+  server: 66.90.116.144
+  sni: app.streamru30.net
   tls: false
   type: hysteria2
 - name: '@OutlineReleasedKey #8'
@@ -776,41 +756,42 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 印度|@ripaojiedian
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 155.117.141.7
-  servername: cloudflare.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
   name: 🇹🇼 台湾4|@ripaojiedian
-  port: 11371
-  server: 136.176.200.6
+  port: 1270
+  server: 136.176.200.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 香港3|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: 🇯🇵 日本6|@ripaojiedian
+  port: 1270
+  server: 163.8.44.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: 🇭🇰 香港3|@ripaojiedian
+  port: 1270
+  server: 87.83.171.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: 香港2|@ripaojiedian
@@ -819,7 +800,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-  server: 151.247.44.7
+  server: 151.247.44.16
   servername: cloudflare.com
   skip-cert-verify: true
   tfo: false
@@ -1001,8 +982,28 @@ proxies:
   cipher: auto
   name: 台湾4|@ripaojiedian
   network: tcp
-  port: '11371'
-  server: 136.176.200.6
+  port: '1270'
+  server: 136.176.200.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 日本6|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 163.8.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 香港3|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 87.83.171.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
