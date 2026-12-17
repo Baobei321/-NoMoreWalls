@@ -9,3 +9,11 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
+- name: 🇸🇬245694 | ⚡️Telegram = t.me/S...
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  port: 443
+  server: 66.90.116.144
+  skip-cert-verify: true
+  sni: app.streamru30.net
+  tls: false
+  type: hysteria2
