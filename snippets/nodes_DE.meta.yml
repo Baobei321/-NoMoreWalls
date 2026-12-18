@@ -9,14 +9,6 @@ proxies:
   sni: hhhhh.apruxdomain.lol
   tls: false
   type: hysteria2
-- name: 🇩🇪245692 | ⚡️Telegram = t.me/S...
-  password: zhangyang
-  port: 6443
-  server: 130.61.50.75
-  skip-cert-verify: true
-  sni: 130.61.50.75
-  tls: false
-  type: hysteria2
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89

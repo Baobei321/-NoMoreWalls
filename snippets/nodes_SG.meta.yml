@@ -9,11 +9,19 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- name: 🇸🇬245694 | ⚡️Telegram = t.me/S...
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  port: 443
-  server: 66.90.116.144
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 新加坡|@ripaojiedian
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.83.114.88
+  servername: cloudflare.com
   skip-cert-verify: true
-  sni: app.streamru30.net
+  tfo: false
   tls: false
-  type: hysteria2
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
