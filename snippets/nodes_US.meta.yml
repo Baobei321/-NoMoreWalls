@@ -7,6 +7,20 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
+- alpn:
+  - h2
+  - http/1.1
+  - h3
+  client-fingerprint: chrome
+  name: 🇺🇸245999 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: uc2o7jf2x4v7ftp7
+  password: nugyyys07r3jmobg
+  port: 49279
+  server: dehs5rob.easyiran.org
+  sni: dehs5rob.easyiran.org
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 🇺🇸 美国1|@ripaojiedian
   network: ws
