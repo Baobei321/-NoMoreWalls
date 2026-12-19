@@ -107,16 +107,6 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 🇩🇪15@exclavevpn
-  obfs: salamander
-  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
-  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
-  port: 443
-  server: hhhhh.apruxdomain.lol
-  skip-cert-verify: true
-  sni: hhhhh.apruxdomain.lol
-  tls: false
-  type: hysteria2
 - name: '@VPsave'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
@@ -131,7 +121,7 @@ proxies:
   sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: '@canfingV2rayNG'
+- name: '@VPsave #1'
   password: 0b396097d052915ef304b40d2bda6a2d
   port: 8443
   server: 179.254.94.184

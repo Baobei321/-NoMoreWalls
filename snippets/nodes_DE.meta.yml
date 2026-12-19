@@ -1,14 +1,4 @@
 proxies:
-- name: 🇩🇪15@exclavevpn
-  obfs: salamander
-  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
-  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
-  port: 443
-  server: hhhhh.apruxdomain.lol
-  skip-cert-verify: true
-  sni: hhhhh.apruxdomain.lol
-  tls: false
-  type: hysteria2
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
