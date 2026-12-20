@@ -1,30 +1,17 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 🇺🇸US_2|2.3MB/s
+  name: 🇺🇸US_2|1.9MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
-  server: 40.27.216.9
+  server: 40.27.216.63
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_4|2.3MB/s
+  name: 🇺🇸US_3|2.5MB/s
   network: tcp
-  port: 1270
-  server: 76.9.109.53
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_5|1.4MB/s
-  network: tcp
-  port: 1270
-  server: 173.232.182.116
+  port: 11371
+  server: 173.232.182.132
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -34,7 +21,7 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇺🇸US_6|2.4MB/s
+  name: 🇺🇸US_4|1.4MB/s
   network: tcp
   port: 11371
   server: 176.126.194.42
@@ -47,10 +34,10 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇺🇸US_7|1.2MB/s
+  name: 🇺🇸US_5|2.0MB/s
   network: tcp
   port: 11371
-  server: 40.27.216.6
+  server: 176.126.194.24
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -58,106 +45,61 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇺🇸US_8|1.5MB/s
-  network: tcp
-  port: 11371
-  server: 176.126.194.15
-  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  name: 🇺🇸US_6|1019KB/s
+  network: ws
+  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
+  port: '443'
+  server: 104.16.72.70
   skip-cert-verify: false
-  tls: true
-  type: vmess
+  sni: unnes.ac.id.r3xxe.eu.cc
+  type: trojan
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇺🇸US_9|1.7MB/s
-  network: tcp
-  port: 1270
-  server: 173.232.182.179
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/49.0.2623.112 Safari/537.36
+    path: /au-mt
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_10|1.4MB/s
+  name: 🇺🇸US_7|1.0MB/s
+  port: 11371
+  server: 173.232.182.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_11|2.7MB/s
+  port: 11371
+  server: 76.9.109.69
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_12|2.5MB/s
   port: 11371
   server: 173.232.182.168
-  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_11|1.3MB/s
+  name: 🇺🇸US_16|1.8MB/s
   port: 11371
-  server: 76.9.109.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_12|2.4MB/s
-  port: 11371
-  server: 173.232.182.105
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_15|3.6MB/s
-  port: 1270
-  server: 173.232.182.161
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_18|2.3MB/s
-  port: 1270
-  server: 173.232.182.116
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_19|3.6MB/s
-  port: 11371
-  server: 173.232.182.96
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_21|1.2MB/s
-  port: 11371
-  server: 173.232.182.123
+  server: 173.232.182.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
