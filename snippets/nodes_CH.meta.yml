@@ -1,26 +1,50 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭CH_5|2.0MB/s
+  port: 1270
+  server: 82.153.233.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇭CH_2|2.4MB/s
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 82.153.233.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇨🇭CH_1|1.2MB/s
+  name: 🇨🇭CH_3|1017KB/s
   network: tcp
   port: '52014'
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 82.153.233.16
+  server: 82.153.233.43
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇨🇭CH_2|1.0MB/s
+  name: 🇨🇭CH_4|1.8MB/s
   network: tcp
-  port: 1270
-  server: 82.153.233.26
+  port: 11371
+  server: 82.153.233.33
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -28,3 +52,23 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭CH_6|1.6MB/s
+  port: 11371
+  server: 82.153.233.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭CH_7|2.7MB/s
+  port: 11371
+  server: 82.153.233.51
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

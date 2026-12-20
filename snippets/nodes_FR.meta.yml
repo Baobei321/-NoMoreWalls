@@ -1,4 +1,13 @@
 proxies:
+- name: 🇫🇷FR_1|1.3MB/s|R002-260618
+  port: 443
+  server: 149.102.245.65
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
