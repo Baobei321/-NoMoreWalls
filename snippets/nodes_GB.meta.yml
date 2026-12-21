@@ -1,4 +1,12 @@
 proxies:
+- name: 🇬🇧GB_1|1.2MB/s
+  password: ''
+  port: '8443'
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31
