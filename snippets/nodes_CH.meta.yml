@@ -1,20 +1,16 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭CH_5|2.0MB/s
-  port: 1270
-  server: 82.153.233.35
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: 🇨🇭CH_1|1.6MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: '19999'
+  server: 82.153.233.63
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇨🇭CH_2|2.4MB/s
+  name: 🇨🇭CH_2|2.9MB/s
   network: tcp
-  port: 52014
+  port: '52014'
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
@@ -22,11 +18,13 @@ proxies:
   servername: cloudflare.com
   tls: true
   type: vless
+  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇨🇭CH_3|1017KB/s
+  name: 🇨🇭CH_3|1.3MB/s
   network: tcp
   port: '52014'
   reality-opts:
@@ -41,10 +39,23 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇨🇭CH_4|1.8MB/s
+  name: 🇨🇭CH_4|1.2MB/s
   network: tcp
-  port: 11371
-  server: 82.153.233.33
+  port: '11371'
+  server: 82.153.233.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇨🇭CH_5|1.3MB/s
+  network: tcp
+  port: 1270
+  server: 82.153.233.17
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -54,21 +65,84 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇭CH_6|1.6MB/s
-  port: 11371
-  server: 82.153.233.42
+  name: 🇨🇭CH_6|1.5MB/s
+  network: tcp
+  port: 1270
+  server: 82.153.233.26
   servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭CH_7|2.7MB/s
-  port: 11371
-  server: 82.153.233.51
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇨🇭CH_7|1.4MB/s
+  network: xhttp
+  port: '443'
+  server: 171.22.18.65
+  servername: public.external.exit51.eclipsecore.is
+  tls: true
+  type: vless
+  udp: true
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  xhttp-opts:
+    host: public.external.exit51.eclipsecore.is
+    mode: packet-up
+    path: /api/v4/media/promo/
+    reuse-settings:
+      c-max-reuse-times: 36-96
+      h-max-request-times: 320-640
+      h-max-reusable-secs: 720-1800
+      max-concurrency: 8-32
+      max-connections: '0'
+    seq-key: part_index
+    seq-placement: cookie
+    session-key: stream_auth
+    session-placement: cookie
+    uplink-data-key: X-Media-Data
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 96-1040
+    x-padding-header: X-Media-Token
+    x-padding-key: _t
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: queryInHeader
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇨🇭CH_8|1.1MB/s
+  network: xhttp
+  port: '443'
+  server: public.external.exit51.eclipsecore.is
+  servername: public.external.exit51.eclipsecore.is
+  tls: true
+  type: vless
+  udp: true
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  xhttp-opts:
+    host: public.external.exit51.eclipsecore.is
+    mode: packet-up
+    path: /api/v4/media/promo/
+    reuse-settings:
+      c-max-reuse-times: 36-96
+      h-max-request-times: 320-640
+      h-max-reusable-secs: 720-1800
+      max-concurrency: 8-32
+      max-connections: '0'
+    seq-key: part_index
+    seq-placement: cookie
+    session-key: stream_auth
+    session-placement: cookie
+    uplink-data-key: X-Media-Data
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 96-1040
+    x-padding-header: X-Media-Token
+    x-padding-key: _t
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: queryInHeader
+  xudp: true
