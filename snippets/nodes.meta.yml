@@ -89,16 +89,6 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 🇸🇬 16@exclavevpn
-  obfs: salamander
-  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
-  port: 443
-  server: 66.42.62.253
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -118,14 +108,13 @@ proxies:
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
-  sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: '@VPsave #1'
-  password: 0b396097d052915ef304b40d2bda6a2d
-  port: 8443
-  server: 179.254.94.184
-  skip-cert-verify: true
+- name: '@OutlineReleasedKey #1'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  sni: 91.211.27.231
   tls: false
   type: hysteria2
 - name: 🚹97@v2ray_configs_pools
@@ -134,6 +123,18 @@ proxies:
   server: 108.181.9.242
   skip-cert-verify: true
   sni: iosapps.itunes.apple.com
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '@meliproxyy'
+  obfs: salamander
+  obfs-password: eqzkfwjlso4xl4dn
+  password: 55sr4jfcmwvaddh4
+  port: 27822
+  server: dl.shayanshopsoftnew.ir
+  skip-cert-verify: false
+  sni: dl.shayanshopsoftnew.ir
   tls: false
   type: hysteria2
 - name: Telegram:@v2rayng3
@@ -254,7 +255,14 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '@VPsave #2'
+- name: 🇺🇸US-🚀@VPNine1
+  password: a1af96a453698e684a4837a5112cb1b2
+  port: 443
+  server: 129.153.220.80
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '@VPsave #1'
   obfs: salamander
   obfs-password: da46afcd70aee39439c6bfdafa387235
   password: aa1277571258a76e3274aa6bb30e38aa
@@ -295,14 +303,14 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '@OutlineReleasedKey #1'
+  name: '@OutlineReleasedKey #2'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #2'
+- name: '@OutlineReleasedKey #4'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
