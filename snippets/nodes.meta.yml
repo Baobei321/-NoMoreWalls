@@ -117,6 +117,17 @@ proxies:
   sni: 91.211.27.231
   tls: false
   type: hysteria2
+- alpn:
+  - h3
+  name: 🇷🇺248987 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
+  password: '1798449136'
+  port: 443
+  server: 84.38.185.57
+  sni: us3.lumacache.com
+  tls: false
+  type: hysteria2
 - name: 🚹97@v2ray_configs_pools
   password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 443
@@ -255,13 +266,6 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 🇺🇸US-🚀@VPNine1
-  password: a1af96a453698e684a4837a5112cb1b2
-  port: 443
-  server: 129.153.220.80
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
 - name: '@VPsave #1'
   obfs: salamander
   obfs-password: da46afcd70aee39439c6bfdafa387235
@@ -269,16 +273,6 @@ proxies:
   port: 443
   server: 48.102.166.185
   skip-cert-verify: false
-  tls: false
-  type: hysteria2
-- name: '@ConfigV2RayNG'
-  obfs: salamander
-  obfs-password: b42d90fa667942aebc734d60
-  password: b42d90fa667942aebc734d60
-  port: 20000
-  server: 159.13.55.48
-  skip-cert-verify: false
-  sni: hy2-au2.whuiy.xyz
   tls: false
   type: hysteria2
 - name: '@KAFING_2'
