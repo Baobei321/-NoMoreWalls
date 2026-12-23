@@ -7,6 +7,23 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
+- name: 🇺🇸249344 | ⚡️Telegram = t.me/S...
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  port: 8443
+  server: 47.89.232.46
+  sni: hysteria2.local,us
+  tls: false
+  type: hysteria2
+- name: 🇺🇸249181 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
+  password: vpndanger
+  port: 443
+  server: 45.38.19.76
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 🇺🇸 美国1|@ripaojiedian
   network: ws
@@ -91,13 +108,20 @@ proxies:
   cipher: auto
   name: 🇺🇸 美国4|@ripaojiedian
   port: 1270
-  server: 82.110.49.17
+  server: 176.116.35.17
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 美国5|@ripaojiedian
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.122.186.45
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
@@ -171,7 +195,7 @@ proxies:
   name: 美国4|@ripaojiedian
   network: tcp
   port: '1270'
-  server: 82.110.49.17
+  server: 176.116.35.17
   servername: xmfhlpy.com
   tls: true
   type: vmess

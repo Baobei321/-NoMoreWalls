@@ -1,10 +1,17 @@
 proxies:
-- name: 韩国|@ripaojiedian
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 韩国|@ripaojiedian
   network: tcp
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  port: 27190
-  server: f01.fzvip1.com
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: '!!str bd4d01addd9e9d51'
+  server: 107.149.126.16
+  servername: www.17173.com
   skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  tfo: false
+  tls: false
+  type: vless
   udp: true
+  uuid: 239ae7ba-9151-49c4-adc8-db3176cf54c6

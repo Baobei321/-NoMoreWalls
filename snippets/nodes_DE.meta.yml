@@ -1,14 +1,4 @@
 proxies:
-- name: 'Telegram@vpnjey #14'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: vpNJEY
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
 - alterId: 0
   cipher: auto
   name: 🇩🇪DE_1|1.8MB/s
