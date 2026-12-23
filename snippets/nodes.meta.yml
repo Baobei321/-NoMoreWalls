@@ -97,17 +97,18 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: '@VPsave'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 171.22.183.158
-  sni: 171.22.183.158
-  tls: false
-  type: hysteria2
 - name: '@OutlineReleasedKey'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
+  tls: false
+  type: hysteria2
+- name: برای اتصال دائمی جوین شو🎐 Tele...
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  skip-cert-verify: false
+  sni: 171.22.183.158
   tls: false
   type: hysteria2
 - name: '@OutlineReleasedKey #1'
@@ -115,17 +116,6 @@ proxies:
   port: 42848
   server: 91.211.27.231
   sni: 91.211.27.231
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '@V2rayNPVTConfig'
-  obfs: salamander
-  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
-  password: '1798449136'
-  port: 443
-  server: 84.38.185.57
-  sni: us3.lumacache.com
   tls: false
   type: hysteria2
 - name: '@meliproxyy'
@@ -160,9 +150,16 @@ proxies:
   sni: sin.wolfrzb.com
   tls: false
   type: hysteria2
+- name: 🇱🇻249346 | ⚡️Telegram = t.me/S...
+  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+  port: 8443
+  server: 104.165.205.42
+  sni: speedtestmark.com
+  tls: false
+  type: hysteria2
 - alpn:
   - h3
-  name: '@meliproxyy #1'
+  name: ' ⚜️Join ->[Telegram:tik7net_vp...'
   obfs: salamander
   obfs-password: eqzkfwjlso4xl4dn
   password: 55sr4jfcmwvaddh4
@@ -280,7 +277,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 🇺🇸US-🚀@VPNine1
+- name: '@meliproxyy #1'
   obfs: salamander
   obfs-password: 4c4140ccb4e89dafc64f531869838f1c
   password: Vpndanger
@@ -310,7 +307,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #3'
+- name: '@OutlineReleasedKey #4'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -466,16 +463,6 @@ proxies:
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: 🇺🇸249181 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
-  password: vpndanger
-  port: 443
-  server: 45.38.19.76
-  skip-cert-verify: true
-  sni: www.bing.com
   tls: false
   type: hysteria2
 - client-fingerprint: chrome

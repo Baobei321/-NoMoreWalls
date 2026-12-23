@@ -14,16 +14,6 @@ proxies:
   sni: hysteria2.local,us
   tls: false
   type: hysteria2
-- name: 🇺🇸249181 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
-  password: vpndanger
-  port: 443
-  server: 45.38.19.76
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 🇺🇸 美国1|@ripaojiedian
   network: ws
