@@ -186,22 +186,14 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: 20 Mbps
-  name: 🇺🇸US_3|1009KB/s
+  down: '100'
+  name: 🇺🇸US_1|1.1MB/s
   port: 35678
-  protocol: udp
-  server: 204.202.24.21
+  server: 204.202.24.20
   skip-cert-verify: true
-  sni: www.bing.com
   type: hysteria
-  up: 20 Mbps
+  up: '100'
   x-toolall-mihomo: true
-- name: 🇺🇸US_2|1.5MB/s
-  port: 443
-  server: 68.235.56.59
-  skip-cert-verify: true
-  tls: true
-  type: http
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89

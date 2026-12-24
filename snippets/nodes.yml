@@ -135,16 +135,30 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 🇲🇽MX_1|1.2MB/s
-  network: tcp
-  port: '1270'
-  server: 151.242.20.8
+  name: 🇩🇪DE_1|1.1MB/s
+  port: 1270
+  server: 64.204.147.53
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+- cipher: aes-256-gcm
+  name: 🇩🇪DE_2|2.6MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.177.109.35
+  type: ss
+- client-fingerprint: chrome
+  name: 🇩🇪DE_3|1.7MB/s
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: '20003'
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
