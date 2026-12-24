@@ -146,7 +146,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: 🇫🇮249726 | ⚡️Telegram = t.me/S...
+  name: ' ⚜️Join ->[Telegram:tik7net_vp...'
   obfs: salamander
   obfs-password: eqzkfwjlso4xl4dn
   password: 55sr4jfcmwvaddh4
@@ -296,15 +296,6 @@ proxies:
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
-  tls: false
-  type: hysteria2
-- name: 🇫🇮249763 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: eqzkfwjlso4xl4dn
-  password: kimvkvwo4gmzidpy
-  port: 27822
-  server: dl.shayanshopsoftnew.ir
-  sni: dl.shayanshopsoftnew.ir
   tls: false
   type: hysteria2
 - name: '@confiig_hub #1'
