@@ -1,4 +1,12 @@
 proxies:
+- name: 🇰🇷KR-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 52.79.200.27
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: random
   name: 🇰🇷 韩国|@ripaojiedian
   password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca

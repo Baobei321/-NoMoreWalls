@@ -237,14 +237,17 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 🇯🇵JP_2|1.4MB/s
-  password: ''
+- name: 🇯🇵JP_1|4.8MB/s
   port: 443
-  server: fan.571589.xyz
+  server: 18.182.134.122
   skip-cert-verify: true
-  sni: fan.571589.xyz
   tls: true
   type: http
+- name: JP_speednode_0046
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
   udp: true
-  username: ''
-  x-toolall-mihomo: true
