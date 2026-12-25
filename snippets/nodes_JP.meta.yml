@@ -120,6 +120,22 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 日本6|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: '!!str 6fe1b8edbe2e29e7'
+  server: 172.81.96.29
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
+- client-fingerprint: chrome
   flow: ''
   name: 日本3|@ripaojiedian
   network: ws
@@ -221,11 +237,14 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 🇯🇵JP_1|4.5MB/s
+- name: 🇯🇵JP_2|1.4MB/s
   password: ''
-  port: '443'
-  server: 18.182.134.122
+  port: 443
+  server: fan.571589.xyz
   skip-cert-verify: true
+  sni: fan.571589.xyz
   tls: true
   type: http
+  udp: true
   username: ''
+  x-toolall-mihomo: true
