@@ -1,37 +1,14 @@
 proxies:
-- name: US_speednode_0170
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_2|1.2MB/s
-  port: 1270
-  server: 82.153.62.44
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: JP_speednode_0047
+- client-fingerprint: chrome
+  name: JP_speednode_0047
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true
-- name: 🇩🇪DE_4|1.2MB/s
-  password: ''
-  port: '9443'
-  server: 135.136.0.98
+  servername: sclass-c2.catcat321.com
   skip-cert-verify: true
   tls: true
-  type: http
-  username: ''
+  type: trojan
+  udp: true
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125

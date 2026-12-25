@@ -530,7 +530,7 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: 🇹🇼TW_1|1.3MB/s
+- name: 🇹🇼 台湾3|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -1051,199 +1051,26 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  name: 🇳🇱NL_1|1.1MB/s
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.239.237.61
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  type: hysteria2
-- name: 🇹🇼TW_2|1.3MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇨🇿CZ_1|1.1MB/s
-  port: 443
-  server: 185.216.35.66
+- client-fingerprint: chrome
+  name: JP_speednode_0047
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  servername: sclass-c2.catcat321.com
   skip-cert-verify: true
   tls: true
-  type: http
+  type: trojan
   udp: true
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸US_1|1.0MB/s
-  port: 35678
-  server: 204.202.24.20
-  skip-cert-verify: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- name: 🇯🇵JP_1|4.8MB/s
+- name: 🇯🇵JP_1|4.9MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇳🇱NL_2|1022KB/s
-  port: 443
-  server: 149.36.51.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0170
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_2|1.2MB/s
-  port: 1270
-  server: 82.153.62.44
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: JP_speednode_0047
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_2|1.3MB/s
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_3|1.0MB/s
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.21
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇨🇳CN_1|2.3MB/s
-  port: 8742
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.207
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8af2:447b:a9b9:b420:ebff/128
-  mtu: 1420
-  name: ❓Other_1|1.0MB/s
-  port: 7559
-  private-key: eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  server: 8.6.112.51
-  type: wireguard
-  udp: true
-- name: 🇳🇱NL_3|3.5MB/s
-  password: ''
-  port: '1005'
-  server: 57.128.231.218
-  skip-cert-verify: true
+- name: 🇰🇷KR_1|1.5MB/s
+  port: 1080
+  server: 183.106.215.208
   type: socks5
-  username: ''
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 🇫🇷FR_1|1.1MB/s
-  network: tcp
-  port: '8443'
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: '6ba85179e30d4fc2'
-  server: 164.138.2.35
-  servername: apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
-  xudp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇳🇱NL_4|3.1MB/s
-  network: tcp
-  port: '443'
-  server: app.streamru16.net
-  servername: app.streamru16.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
-  xudp: true
-- name: 🇺🇸US_4|2.3MB/s
-  password: ''
-  port: '9000'
-  server: 23.236.66.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇫🇷FR_2|2.8MB/s
-  password: ''
-  port: '9443'
-  server: 213.139.9.142
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇩🇪DE_4|1.2MB/s
-  password: ''
-  port: '9443'
-  server: 135.136.0.98
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇺🇸US_5|2.1MB/s
-  password: ''
-  port: '443'
-  server: 104.168.83.114
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
 - name: CA_speednode_0001
   port: 443
   server: 142.44.210.129
@@ -2201,6 +2028,13 @@ proxies:
   type: vless
   udp: true
   uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+- name: US_speednode_0170
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0179
   port: 443
   server: 172.64.68.89
