@@ -1,4 +1,12 @@
 proxies:
+- name: 🇸🇬SG-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.251.208.165
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇸🇬 新加坡|@ripaojiedian
@@ -75,27 +83,6 @@ proxies:
   tls: false
   type: vless
   uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
-- name: SG_speednode_0136
-  port: 443
-  server: 154.26.139.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0137
-  port: 443
-  server: 154.26.139.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0149
-  port: 443
-  server: 154.26.138.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -173,6 +160,20 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: SG_speednode_0136
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0137
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0138
   port: 443
   server: 154.26.138.236
@@ -239,6 +240,13 @@ proxies:
 - name: SG_speednode_0147
   port: 443
   server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http

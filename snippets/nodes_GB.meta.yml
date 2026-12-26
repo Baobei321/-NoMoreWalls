@@ -1,35 +1,4 @@
 proxies:
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇬🇧GB_1|1.4MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 38.114.120.97
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇬🇧GB_2|2.9MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
-    short-id: '!!str '
-  server: smart-api28.maxcdn.cx
-  servername: smart-api28.maxcdn.cx
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2407da5e-ab70-47d2-89f6-faf2fc285d00
-  xudp: true
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000

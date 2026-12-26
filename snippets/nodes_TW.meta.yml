@@ -60,12 +60,3 @@ proxies:
   tls: false
   type: vless
   uuid: 8313ab67-115b-4256-8fd4-211af22466e0
-- name: 🇹🇼TW_1|1.6MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
