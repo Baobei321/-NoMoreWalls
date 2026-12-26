@@ -21,3 +21,7 @@ proxies:
   tls: false
   type: vless
   uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+- name: 🇰🇷KR_1|1.3MB/s
+  port: 1080
+  server: 183.106.215.208
+  type: socks5

@@ -211,43 +211,40 @@ proxies:
   tls: false
   type: vless
   uuid: b21ad2f4-9e4e-4258-80de-5c862cd612c5
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20 Mbps
+- alterId: 0
+  cipher: auto
   name: 🇺🇸US_1|1.1MB/s
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
+  port: 1270
+  server: 38.86.135.39
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  up: 20 Mbps
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸US_2|1023KB/s
-  port: 35678
-  server: 204.202.24.20
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸US_2|1.5MB/s
+  port: 443
+  server: 149.34.248.65
   skip-cert-verify: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- name: 🇺🇸US_3|1.1MB/s
+  sni: 149.34.248.65
+  tls: true
+  type: http
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_3|1.0MB/s
   network: ws
-  port: '80'
-  server: www.hcaptcha.com
+  port: '443'
+  server: 18.160.218.56
+  servername: d76eob7wpy03j.cloudfront.net
+  tls: true
   type: vless
   udp: true
-  uuid: 42c5efc2-9479-49c3-8f4a-88855427cb0c
+  uuid: 17199980-6251-4e11-9e61-878a238b43d7
   ws-opts:
     headers:
-      Host: worker3.cipek2755.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /
+      Host: d76eob7wpy03j.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/63.0.3239.132 Safari/537.36
+    path: /vless
   xudp: true
 - client-fingerprint: chrome
   name: US_speednode_0183
