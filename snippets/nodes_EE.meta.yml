@@ -1,1 +1,19 @@
-proxies: []
+proxies:
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇪🇪EE_1|1.8MB/s
+  network: xhttp
+  port: '8443'
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  xudp: true

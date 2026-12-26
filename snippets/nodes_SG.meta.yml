@@ -1,15 +1,7 @@
 proxies:
-- name: 🇸🇬SG-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 13.229.94.83
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 新加坡|@ripaojiedian
+  name: 🇸🇬 新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -19,7 +11,7 @@ proxies:
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
@@ -35,7 +27,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 新加坡2|@ripaojiedian
+  name: 🇸🇬 新加坡2|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 91.124.168.9
@@ -43,7 +35,7 @@ proxies:
   udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 新加坡3|@ripaojiedian
+  name: 🇸🇬 新加坡3|@ripaojiedian
   network: tcp
   port: 52014
   reality-opts:
@@ -53,20 +45,57 @@ proxies:
   servername: cloudflare.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: '新加坡|@ripaojiedian #1'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 新加坡|@ripaojiedian
   network: tcp
-  port: '11371'
-  server: 91.124.168.6
-  servername: xmfhlpy.com
+  port: 443
+  reality-opts:
+    public-key: 1lHyOfeMQnJ6e6tq75lwxCeLH6TGvjWoMP4R8zlCcBI
+    short-id: '!!str 13f0524036c12fc7'
+  server: 38.127.216.82
+  servername: www.ubuntu.com
+  tls: false
+  type: vless
+  uuid: 89900e62-0bb3-410e-991f-73001837294c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 新加坡2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: '!!str d775f62d2182fd20'
+  server: 107.149.188.183
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
+- name: SG_speednode_0136
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: http
+  udp: true
+- name: SG_speednode_0137
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -144,20 +173,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0136
-  port: 443
-  server: 154.26.139.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0137
-  port: 443
-  server: 154.26.139.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0138
   port: 443
   server: 154.26.138.236
@@ -224,13 +239,6 @@ proxies:
 - name: SG_speednode_0147
   port: 443
   server: 154.26.138.249
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0149
-  port: 443
-  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http

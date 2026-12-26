@@ -10,7 +10,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 香港|@ripaojiedian
+  name: 🇭🇰 香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -20,7 +20,7 @@ proxies:
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: a406f62a-d043-4660-8ea2-4501462e8032
@@ -32,4 +32,43 @@ proxies:
   skip-cert-verify: true
   sni: www.lamer.com
   type: anytls
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 香港|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
+    short-id: '!!str fac2b6838ebd77f9'
+  server: 181.215.18.22
+  servername: www.ubuntu.com
+  tls: false
+  type: vless
+  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 香港2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: '!!str c6b71ca78e0b8edf'
+  server: 191.223.39.187
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
+- name: 🇭🇰HK_1|1.4MB/s
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰HK_2|4.4MB/s
+  password: aqfNMqGyxRTHwXOy
+  port: '26899'
+  server: e.node001.download
+  type: ss
   udp: true

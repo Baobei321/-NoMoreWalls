@@ -34,3 +34,38 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 台湾|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
+    short-id: '!!str 5d8f27f6f68c50ed'
+  server: 130.94.36.68
+  servername: www.ubuntu.com
+  tls: false
+  type: vless
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 台湾2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: '!!str 664f6c2dcbea3b3d'
+  server: 104.192.82.94
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: 8313ab67-115b-4256-8fd4-211af22466e0
+- name: 🇹🇼TW_1|1.6MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=

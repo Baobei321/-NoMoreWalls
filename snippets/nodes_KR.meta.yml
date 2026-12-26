@@ -1,12 +1,4 @@
 proxies:
-- name: 🇰🇷KR-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 52.79.200.27
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: random
   name: 🇰🇷 韩国|@ripaojiedian
   password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
@@ -16,7 +8,16 @@ proxies:
   sni: www.lamer.com
   type: anytls
   udp: true
-- name: 🇰🇷KR_1|1.5MB/s
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 韩国|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
+    short-id: '!!str f0b83ca39040cf62'
+  server: 89.19.49.175
+  servername: www.ubuntu.com
+  tls: false
+  type: vless
+  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
