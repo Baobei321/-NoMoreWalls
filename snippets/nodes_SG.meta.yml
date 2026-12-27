@@ -75,13 +75,21 @@ proxies:
   tls: false
   type: vless
   uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
-- name: SG_speednode_0139
-  port: 443
-  server: 154.26.138.186
-  skip-cert-verify: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇬SG_1|1012KB/s
+  network: tcp
+  port: '2105'
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: '!!str c6c33208'
+  server: b6g339s9e.szf-797q4z0thq1j-node.552213.xyz
+  servername: makona.is
   tls: true
-  type: http
+  type: vless
   udp: true
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  xudp: true
 - name: SG_speednode_0149
   port: 443
   server: 154.26.138.216
@@ -89,22 +97,13 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇸🇬SG_3|1.5MB/s
-  password: c0a34a
-  port: 62000
-  server: 66.80.2.252
-  type: socks5
-  username: usereb7d
-- name: 🇸🇬SG_4|2.3MB/s
-  password: ''
-  port: 9443
-  server: 149.88.99.209
+- name: SG_speednode_0138
+  port: 443
+  server: 154.26.138.236
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: ''
-  x-toolall-mihomo: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -196,9 +195,9 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0138
+- name: SG_speednode_0139
   port: 443
-  server: 154.26.138.236
+  server: 154.26.138.186
   skip-cert-verify: true
   tls: true
   type: http

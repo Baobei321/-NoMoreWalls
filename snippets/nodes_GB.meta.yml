@@ -1,8 +1,23 @@
 proxies:
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇬🇧GB_1|1.8MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: '!!str db04ce8bdb8900f1'
+  server: 177.202.94.2
+  servername: 1.1.1.1
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+  xudp: true
 - client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇬🇧GB_1|1.8MB/s
+  name: 🇬🇧GB_2|1.4MB/s
   network: tcp
   port: '52014'
   reality-opts:
