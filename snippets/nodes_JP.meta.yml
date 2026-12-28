@@ -229,15 +229,13 @@ proxies:
   tls: false
   type: vless
   uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
-- name: 🇯🇵JP_1|2.9MB/s|R002-260618
+- name: 🇯🇵JP_1|3.7MB/s
   password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  sub_tag: R002-260618
+  port: '42000'
+  server: 103.248.150.50
+  skip-cert-verify: true
   type: socks5
-  udp: true
   username: paZFN3JA
-  x-toolall-mihomo: true
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

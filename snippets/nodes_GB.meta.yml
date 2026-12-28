@@ -1,12 +1,4 @@
 proxies:
-- name: 🇬🇧GB_1|3.5MB/s
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000

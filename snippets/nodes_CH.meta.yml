@@ -1,1 +1,19 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇨🇭CH_1|1.4MB/s
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: qozFP6zYjbUk7W6xSbAEjZzRtiE9OH7PjuWIMUPB_i4
+    short-id: '!!str f19ef150a177d3de'
+  server: e2a58ax.ch5.tidalnest.shop
+  servername: e2a58ax.ch5.tidalnest.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
+  xhttp-opts:
+    mode: auto
+    path: /e7c63d5821b7
+  xudp: true

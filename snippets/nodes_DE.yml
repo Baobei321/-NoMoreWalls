@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_1|2.1MB/s
+  name: 🇩🇪DE_1|2.5MB/s
   port: 1270
   server: 64.204.147.251
   servername: xmfhlpy.com
@@ -12,7 +12,18 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_2|2.7MB/s
+  name: 🇩🇪DE_2|1.6MB/s
+  port: 1270
+  server: 151.242.31.170
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE_3|1.5MB/s
   port: 1270
   server: 64.204.147.53
   servername: xmfhlpy.com
@@ -22,29 +33,15 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇩🇪DE_4|2.2MB/s
+  name: 🇩🇪DE_4|3.7MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.216
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪DE_5|1.8MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.145
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪DE_6|3.2MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.125.9
+  server: 82.153.62.181
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_7|2.4MB/s
+  name: 🇩🇪DE_5|2.0MB/s
   port: 1270
   server: 136.176.125.8
   servername: xmfhlpy.com
@@ -55,7 +52,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: '0'
   cipher: auto
-  name: 🇩🇪DE_8|2.6MB/s
+  name: 🇩🇪DE_8|2.3MB/s
   network: tcp
   port: '1270'
   server: 64.204.147.161
@@ -68,34 +65,10 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_9|1.1MB/s
-  network: tcp
-  port: 1270
-  server: 82.153.62.44
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_17|1.8MB/s
+  name: 🇩🇪DE_11|2.5MB/s
   port: 1270
   server: 64.204.147.89
   servername: 64.204.147.89
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_16|2.5MB/s
-  port: 1270
-  server: 64.204.147.161
-  servername: 64.204.147.161
   skip-cert-verify: true
   tls: true
   type: vmess

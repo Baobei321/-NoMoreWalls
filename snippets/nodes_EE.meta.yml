@@ -1,1 +1,17 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇪🇪EE_1|1.8MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: aOSsn0B4042rLVuAjStrz6tpQDVwqtQ619j9FO7t120
+    short-id: '!!str 8f014b41474a5b8f'
+  server: 144.31.34.176
+  servername: e6.cookiesvpn.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: da2eb7cb-3d82-597a-80de-ddde254f8b0e
+  xudp: true
