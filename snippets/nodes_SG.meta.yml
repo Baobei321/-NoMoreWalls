@@ -24,6 +24,34 @@ proxies:
   sni: www.lamer.com.sg
   type: anytls
   udp: true
+- name: SG_speednode_0136
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0138
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0142
+  port: 443
+  server: 154.26.138.78
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0143
+  port: 443
+  server: 154.26.138.246
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -101,23 +129,9 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0136
-  port: 443
-  server: 154.26.139.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0137
   port: 443
   server: 154.26.139.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0138
-  port: 443
-  server: 154.26.138.236
   skip-cert-verify: true
   tls: true
   type: http
@@ -139,20 +153,6 @@ proxies:
 - name: SG_speednode_0141
   port: 443
   server: 154.26.138.240
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0142
-  port: 443
-  server: 154.26.138.78
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0143
-  port: 443
-  server: 154.26.138.246
   skip-cert-verify: true
   tls: true
   type: http

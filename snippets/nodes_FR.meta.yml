@@ -1,43 +1,12 @@
 proxies:
-- down: ''
-  fingerprint: ''
-  name: 🇫🇷FR_1|3.9MB/s
-  obfs: ''
-  obfs-password: ''
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- name: 🇫🇷FR_1|1.2MB/s
+  password: ''
   port: '443'
-  server: vpn-fr-001.fastervpn.world
-  skip-cert-verify: true
-  sni: vpn-fr-001.fastervpn.world
-  type: hysteria2
-  up: ''
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷FR_2|1.5MB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- name: 🇫🇷FR_3|1.8MB/s
-  password: eb2c21bf-ac84-442e-8869-c0f208ef9a4c
-  port: 8443
-  server: 135.126.18.11
-  sni: fr.static-s3.org
-  type: hysteria2
-  x-toolall-mihomo: true
-- name: FR_speednode_0016
-  port: 23856
-  server: 51.159.225.196
+  server: 141.94.16.250
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
+  username: ''
 - name: FR_speednode_0017
   password: None
   port: 23856

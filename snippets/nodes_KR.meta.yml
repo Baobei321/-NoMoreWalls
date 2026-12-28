@@ -24,3 +24,15 @@ proxies:
   sni: www.lamer.com
   type: anytls
   udp: true
+- down: ''
+  fingerprint: ''
+  name: 🇰🇷KR_1|3.1MB/s
+  obfs: ''
+  obfs-password: ''
+  password: f6207505171a5f7e7cb36ae9
+  port: '443'
+  server: 158.180.78.108
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  up: ''
