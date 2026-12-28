@@ -1,23 +1,26 @@
 proxies:
-- client-fingerprint: random
-  name: 🇰🇷 韩国|@ripaojiedian
-  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
-  port: 36779
-  server: 177.2.20.245
-  skip-cert-verify: true
-  sni: www.lamer.com
-  type: anytls
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 韩国|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
-    short-id: '!!str f0b83ca39040cf62'
-  server: 89.19.49.175
-  servername: www.ubuntu.com
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: '!!str bd4d01addd9e9d51'
+  server: 107.149.126.46
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
   tls: false
   type: vless
-  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+  udp: true
+  uuid: c5b9a993-f3f2-422d-a98c-eee34a9ed187
+- client-fingerprint: random
+  name: 🇰🇷 韩国2|@ripaojiedian
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  port: 36779
+  server: 177.2.20.241
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: anytls
+  udp: true

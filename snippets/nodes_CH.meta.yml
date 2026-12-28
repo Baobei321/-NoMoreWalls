@@ -1,19 +1,28 @@
 proxies:
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇨🇭CH_1|1.4MB/s
-  network: xhttp
-  port: '443'
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇭CH_3|2.8MB/s
+  network: tcp
+  port: 52014
   reality-opts:
-    public-key: qozFP6zYjbUk7W6xSbAEjZzRtiE9OH7PjuWIMUPB_i4
-    short-id: '!!str f19ef150a177d3de'
-  server: e2a58ax.ch5.tidalnest.shop
-  servername: e2a58ax.ch5.tidalnest.shop
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.83.209.160
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
-  xhttp-opts:
-    mode: auto
-    path: /e7c63d5821b7
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: '0'
+  cipher: auto
+  name: 🇨🇭CH_2|2.5MB/s
+  network: tcp
+  port: 11371
+  server: 178.83.209.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
