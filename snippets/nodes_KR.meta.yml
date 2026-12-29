@@ -1,38 +1,37 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 韩国|@ripaojiedian
+  name: 🇯🇵JP_3|3.1MB/s
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0592
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 韩国2|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
     public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
     short-id: '!!str bd4d01addd9e9d51'
-  server: 107.149.126.46
+  server: 107.149.126.51
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: c5b9a993-f3f2-422d-a98c-eee34a9ed187
-- client-fingerprint: random
-  name: 🇰🇷 韩国2|@ripaojiedian
-  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
-  port: 36779
-  server: 177.2.20.241
-  skip-cert-verify: true
-  sni: www.lamer.com
-  type: anytls
+  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷KR_1|1017KB/s
+  password: NGmZZD-VDMrdpAkaML3pxBfL
+  port: '2056'
+  server: 177.2.185.199
+  type: ss
   udp: true
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_1|3.1MB/s
-  obfs: ''
-  obfs-password: ''
-  password: f6207505171a5f7e7cb36ae9
-  port: '443'
-  server: 158.180.78.108
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-  up: ''

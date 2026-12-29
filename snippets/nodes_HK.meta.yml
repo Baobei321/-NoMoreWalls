@@ -1,17 +1,50 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
+  name: 🇭🇰HK_1|2.6MB/s
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: 香港|@ripaojiedian
   network: tcp
-  port: 24131
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 香港3|@ripaojiedian
+  network: tcp
+  port: 443
   reality-opts:
-    public-key: mZxHSiPzHlbjaams2N3x-R9sEGjsfnQyMpR2XWg2KmU
-    short-id: '!!str 88112784'
-  server: hk-2.fzvip1.com
-  servername: www.lamer.com.hk
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: '!!str c6b71ca78e0b8edf'
+  server: 191.223.39.187
+  servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
+- name: 🇭🇰HK_2|2.1MB/s
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: '31003'
+  server: 2.26.204.46
+  skip-cert-verify: true
+  type: socks5
+  username: socks
