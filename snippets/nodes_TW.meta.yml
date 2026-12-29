@@ -12,7 +12,7 @@ proxies:
   type: vless
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556
-- name: 🇹🇼TW_2|1.3MB/s
+- name: 🇹🇼 台湾2|@ripaojiedian
   network: ws
   password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
   port: 443
@@ -37,10 +37,3 @@ proxies:
     headers:
       Host: zhilegelian444.bpca2026.top
     path: '%2Fimages'
-- name: 🇹🇼TW_1|2.7MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=

@@ -1,65 +1,18 @@
 proxies:
-- client-fingerprint: edge
-  encryption: none
-  name: 🇸🇪SE_1|3.1MB/s
-  network: xhttp
-  port: '8443'
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: '!!str 40a4b9403abe554c'
-  server: r7.pythonmakemigreat.wiki
-  servername: cdn.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    mode: packet-up
-    path: /
-    reuse-settings:
-      max-connections: '3'
-    x-padding-bytes: 100-500
-  xudp: true
-- client-fingerprint: safari
-  encryption: none
-  name: 🇸🇪SE_2|2.4MB/s
-  network: xhttp
-  port: '8443'
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: '!!str 40a4b9403abe554c'
-  server: kx7.pythonmakemigreat.wiki
-  servername: cdn.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    mode: packet-up
-    path: /
-    x-padding-bytes: 100-500
-  xudp: true
 - client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇪SE_3|2.3MB/s
+  name: 🇸🇪SE_1|4.5MB/s
   network: xhttp
-  port: '8443'
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: '!!str '
-  server: r8.pythonmakemigreat.wiki
-  servername: cdn.study.golangwikito.cfd
+  port: '443'
+  server: 52.84.150.167
+  servername: sh.zyrpaketsalam.online
   tls: true
   type: vless
   udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  uuid: 65e817bd-d972-489d-865c-1a165dee79df
   xhttp-opts:
-    host: r8.pythonmakemigreat.wiki
+    host: sh.zyrpaketsalam.online
     mode: packet-up
-    path: /
-    reuse-settings:
-      max-connections: '3'
-    x-padding-bytes: 100-500
+    path: /api/sync/v3
   xudp: true
 - name: SE_speednode_0124
   port: 8443

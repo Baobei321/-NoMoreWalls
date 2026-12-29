@@ -54,7 +54,7 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0491
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_2|2.1MB/s
+  name: 日本1|@ripaojiedian
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -152,7 +152,7 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 🇯🇵JP_1|4.9MB/s
+- name: 🇯🇵JP_1|5.0MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true

@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇨🇦CA_2|1.8MB/s
+  name: 加拿大|@ripaojiedian
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -12,7 +12,7 @@ proxies:
   type: vless
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
-- name: 🇨🇦CA_1|2.6MB/s
+- name: 🇨🇦CA_1|1.6MB/s
   obfs: salamander
   obfs-password: KCxd7iT2uwrrWvLM
   password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
@@ -22,14 +22,6 @@ proxies:
   sni: vpn.local
   type: hysteria2
   x-toolall-mihomo: true
-- name: 🇨🇦CA_3|1.5MB/s
-  password: ''
-  port: '9443'
-  server: 181.215.52.6
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
 - name: CA_speednode_0001
   port: 443
   server: 142.44.210.129
