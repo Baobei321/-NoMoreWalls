@@ -28,6 +28,45 @@ proxies:
   type: vless
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_1|2.5MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: '!!str 569eb4ca6edbd45f'
+  server: de2.lalibobi.online
+  servername: rheinmode.rtxownerez.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  xudp: true
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - newde2.setmedia.ir
+    path:
+    - /digikala
+  name: 🇩🇪DE_2|4.0MB/s
+  network: http
+  port: '8080'
+  server: 178.83.46.80
+  type: vless
+  udp: true
+  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
+  xudp: true
+- name: 🇩🇪DE_3|3.9MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - name: US_speednode_0170
   port: 443
   server: 172.64.69.89
@@ -35,17 +74,42 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_2|1.1MB/s|K001-260618
-  password: 'null'
+- name: US_speednode_0179
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
+- name: DK_speednode_0011
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0012
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0013
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_10|2.1MB/s
+  password: 'null'
+  port: '9002'
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
   username: 'null'
-  x-toolall-mihomo: true
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125

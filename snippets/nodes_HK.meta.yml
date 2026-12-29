@@ -41,3 +41,9 @@ proxies:
   type: vless
   udp: true
   uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
+- name: 🇭🇰HK_1|4.2MB/s
+  password: '!!str 6666'
+  port: 6666
+  server: 8.210.157.145
+  type: socks5
+  username: '6666'

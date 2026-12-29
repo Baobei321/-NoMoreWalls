@@ -1,6 +1,7 @@
 proxies:
 - client-fingerprint: chrome
-  name: 🇸🇪SE_1|4.5MB/s
+  encryption: none
+  name: 🇸🇪SE_1|3.4MB/s
   network: xhttp
   port: '443'
   server: 52.84.150.167

@@ -152,12 +152,19 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 🇯🇵JP_1|5.0MB/s
-  port: 443
-  server: 18.182.134.122
+- name: 🇯🇵JP_1|1.6MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+- name: 🇯🇵JP_2|2.0MB/s
+  password: ZWCdC3C1
+  port: '42000'
+  server: 103.248.150.166
   skip-cert-verify: true
-  tls: true
-  type: http
+  type: socks5
+  username: x0dM1dTw
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

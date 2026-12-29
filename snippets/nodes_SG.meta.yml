@@ -55,6 +55,30 @@ proxies:
     headers:
       Host: 129.150.32.12
     path: '%2F'
+- name: SG_speednode_0138
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0147
+  port: 443
+  server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬SG_3|2.4MB/s
+  password: ''
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -146,13 +170,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0138
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0139
   port: 443
   server: 154.26.138.186
@@ -205,13 +222,6 @@ proxies:
 - name: SG_speednode_0146
   port: 443
   server: 154.26.138.233
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0147
-  port: 443
-  server: 154.26.138.249
   skip-cert-verify: true
   tls: true
   type: http
