@@ -1,27 +1,53 @@
 proxies:
+- name: vpnbaz
+  obfs: salamander
+  obfs-password: 141bykif4148rtll
+  password: 5wnfo81jw35128k0
+  port: 48295
+  server: 31.76.27.151
+  skip-cert-verify: false
+  sni: 31.76.27.151
+  tls: false
+  type: hysteria2
 - cipher: chacha20-ietf-poly1305
-  name: 德国|@ripaojiedian
+  name: 🇳🇱NL_2|1.5MB/s
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
-- http-opts:
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE_1|1.3MB/s
+  network: ws
+  port: 80
+  server: 186.240.149.219
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 8870c04f-fb75-456f-ae9d-b8a189ccd3ef
+  ws-opts:
+    headers:
+      Host: smarty.co.uk.elsherif123.online
+    path: /vmess
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
     headers:
       Host:
-      - newde2.setmedia.ir
+      - tgju.org
     method: GET
     path:
-    - /digikala
-  name: 🇩🇪DE_1|3.3MB/s
+    - /api/v1/stream
+  name: 🇩🇪DE_2|1.1MB/s
   network: http
-  port: 8080
-  server: 178.83.46.80
+  port: 80
+  server: grs3.camellora1.ir
   tls: false
   type: vless
   udp: true
-  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
-- name: 🇩🇪DE_4|3.2MB/s
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- name: 🇩🇪DE_3|1.4MB/s
   password: 'null'
   port: 443
   server: 172.64.69.89
@@ -36,23 +62,37 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0179
+- name: 🇩🇪DE_5|1.1MB/s|K001-260618
+  password: 'null'
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
+  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0011
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
+  username: 'null'
+  x-toolall-mihomo: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_6|3.6MB/s
+  network: ws
+  port: '443'
+  server: 104.24.242.168
+  servername: cf.volvo.de5.net
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: DK_speednode_0012
-  port: 9002
-  server: 158.173.154.4
+  uuid: 7cfed3f6-64a9-4047-b361-e8f46a3e0480
+  ws-opts:
+    headers:
+      Host: cf.volvo.de5.net
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; BLL-L22 Build/HUAWEIBLL-L22) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
+    path: /?ed=2048
+  xudp: true
+- name: DE_speednode_0003
+  port: 443
+  server: 159.69.94.125
   skip-cert-verify: true
   tls: true
   type: http
@@ -75,163 +115,6 @@ proxies:
   password: None
   port: 443
   server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_13|3.2MB/s
-  network: ws
-  port: '443'
-  server: 172.67.75.172
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-  ws-opts:
-    headers:
-      Host: 9t94roac1ew8n93sdrq.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/67.0.3396.87 Safari/537.36
-    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_14|3.0MB/s
-  network: ws
-  port: '443'
-  server: columbia.edu
-  servername: wallweb-4ez.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  ws-opts:
-    headers:
-      Host: wallweb-4ez.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.89 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇩🇪DE_15|1.5MB/s
-  network: ws
-  port: '443'
-  server: balancer.davaibezbana.cc
-  servername: balancer.davaibezbana.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: d70566fa-e9cc-c350-8344-de15b860d8b3
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/533.4
-        (KHTML, like Gecko) Chrome/5.0.375.99 Safari/533.4
-    path: /upload/session
-  xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: 🇩🇪DE_16|2.8MB/s
-  network: xhttp
-  port: '443'
-  server: media.lumenassets.top
-  servername: media.lumenassets.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
-  xhttp-opts:
-    mode: auto
-    path: /assets/2d7fabfa0608cc00
-  xudp: true
-- client-fingerprint: edge
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_17|1.1MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: -sth-SZlad_ntEw6qg-ECr-RR02dLWIAlB5dzMVOml4
-    short-id: '!!str 3b44c5926c4c7a86'
-  server: 82.148.239.201
-  servername: cloudru.bravada-connect.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 90ee59a4-1c0f-5e76-a407-20e11674764a
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_18|2.0MB/s
-  network: ws
-  port: '443'
-  server: 84.38.184.32
-  servername: 84-38-184-32.sslip.io
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9791a066-8581-443f-84f5-2b63ba1eb4f8
-  ws-opts:
-    headers:
-      Host: 84-38-184-32.sslip.io
-      User-Agent: Mozilla/5.0 (Linux; Android 5.1; A1601 Build/LMY47I) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/52.0.2743.98 Mobile Safari/537.36
-    path: /stream/video41?smf_observe=m5GmY9XyqNcJARHXRT4koBYiluxXzrWjBpSH6anHHBA
-  xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_19|4.5MB/s
-  network: xhttp
-  port: '8443'
-  server: 84.21.189.167
-  servername: de3.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 549ae50c2f86
-  name: 🇩🇪DE_20|4.2MB/s
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: YNGpL-1SzV3163AjZFtvTP9e6TGyVtxlLQ8i4eouYBM
-    short-id: '!!str c0845270f1c8c575'
-  server: 4dc0acg.de3.brisbyne.shop
-  servername: 4dc0acg.de3.brisbyne.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7c60796c-3790-41ef-b415-b54857b96df2
-  xudp: true
-- name: 🇩🇪DE_21|2.8MB/s
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: DE_speednode_0003
-  port: 443
-  server: 159.69.94.125
   skip-cert-verify: true
   tls: true
   type: http

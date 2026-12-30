@@ -19,48 +19,15 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_1|1.6MB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇷FR_2|3.2MB/s
-  network: xhttp
-  port: '443'
-  server: catalog.ekbmoeskline.ru
-  servername: catalog.ekbmoeskline.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d63fd50-052b-4ac3-81a9-c2e391e068e2
-  xhttp-opts:
-    host: catalog.ekbmoeskline.ru
-    mode: packet-up
-    path: /api/uploadFile/
-    reuse-settings:
-      c-max-reuse-times: '100'
-      h-keep-alive-period: 30
-      h-max-reusable-secs: '300'
-      max-concurrency: 16-32
-      max-connections: '0'
-    sc-max-each-post-bytes: 4096
-    uplink-data-key: X-Payload
-    uplink-data-placement: header
-    uplink-http-method: GET
-  xudp: true
 - name: FR_speednode_0016
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FR_speednode_0017
+  password: None
   port: 23856
   server: 51.159.225.196
   skip-cert-verify: true
@@ -76,6 +43,13 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: FR_speednode_0019
+  port: 19362
+  server: 51.159.225.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: FR_speednode_0020
   port: 443
   server: 82.66.235.221

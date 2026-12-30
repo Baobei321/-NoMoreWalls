@@ -1,28 +1,4 @@
 proxies:
-- name: 🇬🇧253838 | ⚡️Telegram = t.me/S...
-  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
-  port: 8443
-  server: 205.237.109.162
-  skip-cert-verify: true
-  sni: hopp-netherland-new.dynuddns.net
-  tls: false
-  type: hysteria2
-- name: 🇬🇧253839 | ⚡️Telegram = t.me/S...
-  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
-  port: 8443
-  server: 205.237.109.163
-  skip-cert-verify: true
-  sni: hopp-netherland-new.dynuddns.net
-  tls: false
-  type: hysteria2
-- name: 🇬🇧GB_1|1.1MB/s
-  password: ''
-  port: '9443'
-  server: 37.221.113.162
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000

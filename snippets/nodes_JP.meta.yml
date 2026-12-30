@@ -237,23 +237,12 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- client-fingerprint: chrome
-  name: 🇯🇵JP_1|3.8MB/s
-  network: ws
-  port: '443'
-  server: saas.sin.fan
-  servername: v2n1.11676767.xyz
+- name: 🇯🇵JP_1|5.0MB/s
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v2n1.11676767.xyz
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
-  xudp: true
+  type: http
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
