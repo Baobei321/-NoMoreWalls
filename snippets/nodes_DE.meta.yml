@@ -10,27 +10,26 @@ proxies:
   tls: false
   type: hysteria2
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_2|1.5MB/s
+  name: 德国|@ripaojiedian
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_1|1.3MB/s
-  network: ws
-  port: 80
-  server: 186.240.149.219
-  skip-cert-verify: true
-  tls: false
-  type: vmess
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_1|1.6MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: B-JchlqvX3kQ-08nQYXIaoeWogVWeKY_QGKFkigChBA
+    short-id: '!!str 0ed870f4132c246b'
+  server: 178.214.109.32
+  servername: s4z21lap4a.mail.ru
+  tls: true
+  type: vless
   udp: true
-  uuid: 8870c04f-fb75-456f-ae9d-b8a189ccd3ef
-  ws-opts:
-    headers:
-      Host: smarty.co.uk.elsherif123.online
-    path: /vmess
+  uuid: 76e47424-5ecc-49ec-a257-b9ded7d6b214
 - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
   http-opts:
     headers:
@@ -39,22 +38,14 @@ proxies:
     method: GET
     path:
     - /api/v1/stream
-  name: 🇩🇪DE_2|1.1MB/s
+  name: 🇩🇪DE_2|3.9MB/s
   network: http
   port: 80
-  server: grs3.camellora1.ir
+  server: grs2.camellora1.ir
   tls: false
   type: vless
   udp: true
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: 🇩🇪DE_3|1.4MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - name: US_speednode_0170
   port: 443
   server: 172.64.69.89
@@ -62,34 +53,35 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_5|1.1MB/s|K001-260618
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
+- name: DK_speednode_0011
+  port: 9002
+  server: 158.173.154.1
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_6|3.6MB/s
-  network: ws
-  port: '443'
-  server: 104.24.242.168
-  servername: cf.volvo.de5.net
+- name: DK_speednode_0009
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 7cfed3f6-64a9-4047-b361-e8f46a3e0480
-  ws-opts:
-    headers:
-      Host: cf.volvo.de5.net
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; BLL-L22 Build/HUAWEIBLL-L22) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
-    path: /?ed=2048
-  xudp: true
+- name: DK_speednode_0013
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0014
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125

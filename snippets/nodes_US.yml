@@ -1,14 +1,1 @@
-proxies:
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 🇺🇸US_1|3.0MB/s
-  network: ws
-  port: 58739
-  server: x.wee.zategoo.top
-  tls: true
-  type: vmess
-  uuid: fc39f456-f375-4b6d-bcfc-9b478b500615
-  ws-opts:
-    path: /resource
-  x-toolall-mihomo: true
+proxies: []
