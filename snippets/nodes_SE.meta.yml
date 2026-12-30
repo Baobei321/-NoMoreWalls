@@ -1,20 +1,22 @@
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇪SE_1|3.4MB/s
+- client-fingerprint: safari
+  name: 🇸🇪SE_1|2.9MB/s
   network: xhttp
-  port: '443'
-  server: 52.84.150.167
-  servername: sh.zyrpaketsalam.online
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: '!!str 40a4b9403abe554c'
+  server: r7.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
   tls: true
   type: vless
   udp: true
-  uuid: 65e817bd-d972-489d-865c-1a165dee79df
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   xhttp-opts:
-    host: sh.zyrpaketsalam.online
+    host: cdn.study.golangwikito.cfd
     mode: packet-up
-    path: /api/sync/v3
-  xudp: true
+    path: /
+    x-padding-bytes: 100-500
 - name: SE_speednode_0124
   port: 8443
   server: 77.221.136.60

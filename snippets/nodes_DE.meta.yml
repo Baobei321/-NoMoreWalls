@@ -1,65 +1,27 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 德国2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc
-    short-id: '!!str ed01ae834922b965'
-  server: 47.254.173.61
-  servername: www.ubuntu.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
+- cipher: chacha20-ietf-poly1305
   name: 德国|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
+  type: ss
   udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_1|2.5MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: '!!str 569eb4ca6edbd45f'
-  server: de2.lalibobi.online
-  servername: rheinmode.rtxownerez.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-  xudp: true
-- encryption: none
-  http-opts:
+- http-opts:
     headers:
       Host:
       - newde2.setmedia.ir
+    method: GET
     path:
     - /digikala
-  name: 🇩🇪DE_2|4.0MB/s
+  name: 🇩🇪DE_1|3.3MB/s
   network: http
-  port: '8080'
+  port: 8080
   server: 178.83.46.80
+  tls: false
   type: vless
   udp: true
   uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
-  xudp: true
-- name: 🇩🇪DE_3|3.9MB/s
+- name: 🇩🇪DE_4|3.2MB/s
   password: 'null'
   port: 443
   server: 172.64.69.89
@@ -95,28 +57,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0013
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_10|2.1MB/s
-  password: 'null'
-  port: '9002'
-  server: 158.173.154.2
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: DE_speednode_0003
-  port: 443
-  server: 159.69.94.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: DE_speednode_0004
   port: 443
   server: 193.233.75.115
@@ -135,6 +75,163 @@ proxies:
   password: None
   port: 443
   server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_13|3.2MB/s
+  network: ws
+  port: '443'
+  server: 172.67.75.172
+  servername: 9t94roac1ew8n93sdrq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
+  ws-opts:
+    headers:
+      Host: 9t94roac1ew8n93sdrq.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/67.0.3396.87 Safari/537.36
+    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_14|3.0MB/s
+  network: ws
+  port: '443'
+  server: columbia.edu
+  servername: wallweb-4ez.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  ws-opts:
+    headers:
+      Host: wallweb-4ez.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.89 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪DE_15|1.5MB/s
+  network: ws
+  port: '443'
+  server: balancer.davaibezbana.cc
+  servername: balancer.davaibezbana.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: d70566fa-e9cc-c350-8344-de15b860d8b3
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/533.4
+        (KHTML, like Gecko) Chrome/5.0.375.99 Safari/533.4
+    path: /upload/session
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪DE_16|2.8MB/s
+  network: xhttp
+  port: '443'
+  server: media.lumenassets.top
+  servername: media.lumenassets.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: ce93f248-c943-497e-800d-670bdaf40366
+  xhttp-opts:
+    mode: auto
+    path: /assets/2d7fabfa0608cc00
+  xudp: true
+- client-fingerprint: edge
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_17|1.1MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: -sth-SZlad_ntEw6qg-ECr-RR02dLWIAlB5dzMVOml4
+    short-id: '!!str 3b44c5926c4c7a86'
+  server: 82.148.239.201
+  servername: cloudru.bravada-connect.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 90ee59a4-1c0f-5e76-a407-20e11674764a
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_18|2.0MB/s
+  network: ws
+  port: '443'
+  server: 84.38.184.32
+  servername: 84-38-184-32.sslip.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9791a066-8581-443f-84f5-2b63ba1eb4f8
+  ws-opts:
+    headers:
+      Host: 84-38-184-32.sslip.io
+      User-Agent: Mozilla/5.0 (Linux; Android 5.1; A1601 Build/LMY47I) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/52.0.2743.98 Mobile Safari/537.36
+    path: /stream/video41?smf_observe=m5GmY9XyqNcJARHXRT4koBYiluxXzrWjBpSH6anHHBA
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_19|4.5MB/s
+  network: xhttp
+  port: '8443'
+  server: 84.21.189.167
+  servername: de3.relaysurf.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  grpc-opts:
+    grpc-service-name: 549ae50c2f86
+  name: 🇩🇪DE_20|4.2MB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: YNGpL-1SzV3163AjZFtvTP9e6TGyVtxlLQ8i4eouYBM
+    short-id: '!!str c0845270f1c8c575'
+  server: 4dc0acg.de3.brisbyne.shop
+  servername: 4dc0acg.de3.brisbyne.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7c60796c-3790-41ef-b415-b54857b96df2
+  xudp: true
+- name: 🇩🇪DE_21|2.8MB/s
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: DE_speednode_0003
+  port: 443
+  server: 159.69.94.125
   skip-cert-verify: true
   tls: true
   type: http

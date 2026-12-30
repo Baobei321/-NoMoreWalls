@@ -1,33 +1,14 @@
 proxies:
+- cipher: chacha20-ietf-poly1305
+  name: 香港|@ripaojiedian
+  password: '!!str 428873705822'
+  port: 30341
+  server: 34.150.88.71
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 香港2|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 香港|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 香港3|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -40,10 +21,11 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
-- name: 🇭🇰HK_1|4.2MB/s
-  password: '!!str 6666'
-  port: 6666
-  server: 8.210.157.145
-  type: socks5
-  username: '6666'
+  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
+- name: 🇭🇰HK_1|3.1MB/s
+  password: ''
+  port: '8080'
+  server: 34.96.238.40
+  skip-cert-verify: true
+  type: http
+  username: ''

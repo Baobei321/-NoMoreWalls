@@ -15,40 +15,14 @@ proxies:
   sni: hopp-netherland-new.dynuddns.net
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 英国|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
+- name: 🇬🇧GB_1|1.1MB/s
+  password: ''
+  port: '9443'
+  server: 37.221.113.162
   skip-cert-verify: true
-  tfo: false
   tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇬🇧GB_1|2.3MB/s
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
-    short-id: '!!str 3c139a393c813a'
-    support-x25519mlkem768: true
-  server: uk.soonteam.online
-  servername: mongodb.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
-  xhttp-opts:
-    host: www.speedtest.net
-    mode: auto
-    path: /e@SoonTeam
-    x-padding-bytes: 100-1000
-  xudp: true
+  type: http
+  username: ''
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000
