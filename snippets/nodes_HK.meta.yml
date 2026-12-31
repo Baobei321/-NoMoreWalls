@@ -1,14 +1,7 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 香港|@ripaojiedian
-  password: '!!str 428873705822'
-  port: 30341
-  server: 34.150.88.71
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 香港2|@ripaojiedian
+  name: 香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -21,4 +14,42 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
+  uuid: f64f5c6c-33bc-4009-b6de-981407bc2289
+- client-fingerprint: firefox
+  name: 🇭🇰 香港2|@ripaojiedian
+  network: ws
+  port: 443
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: /FireflyIsTrue
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  flow: ''
+  name: 香港2|@ripaojiedian
+  network: ws
+  port: 443
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: '%2FFireflyIsTrue'
+- name: 🇭🇰HK_1|1.3MB/s
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks

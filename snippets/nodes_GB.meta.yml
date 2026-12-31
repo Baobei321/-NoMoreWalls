@@ -1,25 +1,4 @@
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇬🇧GB_1|2.3MB/s
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
-    short-id: '!!str 3c139a393c813a'
-    support-x25519mlkem768: true
-  server: uk.soonteam.online
-  servername: mongodb.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
-  xhttp-opts:
-    host: www.speedtest.net
-    mode: auto
-    path: /e@SoonTeam
-    x-padding-bytes: 100-1000
-  xudp: true
 - name: SE_speednode_0124
   port: 8443
   server: 77.221.136.60
@@ -27,6 +6,23 @@ proxies:
   tls: true
   type: http
   udp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 🇬🇧GB_2|3.1MB/s
+  network: xhttp
+  port: '443'
+  server: 18.239.83.73
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000
