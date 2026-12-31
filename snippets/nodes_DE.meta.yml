@@ -1,6 +1,16 @@
 proxies:
+- name: 'Telegram@vpnjey #16'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpnjeY
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_2|1.8MB/s
+  name: 德国|@ripaojiedian
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
@@ -29,53 +39,17 @@ proxies:
     headers:
       Host:
       - tgju.org
+    method: GET
     path:
     - /api/v1/stream
-  name: 🇩🇪DE_9|1000KB/s
+  name: 🇩🇪DE_1|1.1MB/s
   network: http
-  packet-encoding: none
-  port: 80
-  server: grs2.camellora1.ir
-  servername: grs2.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    path:
-    - /api/v1/stream
-  name: 🇩🇪DE_10|3.4MB/s
-  network: http
-  packet-encoding: none
   port: 80
   server: grs3.camellora1.ir
-  servername: grs3.camellora1.ir
   tls: false
   type: vless
   udp: true
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_5|1.4MB/s
-  network: ws
-  port: '443'
-  server: 192.124.189.90
-  servername: 48na9.nsgf.3b8.bc.edui.bbroot.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
-  ws-opts:
-    headers:
-      Host: 48na9.nsgf.3b8.bc.edui.bbroot.com
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX3 Build/HUAWEITRT-LX3) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /pg/li8571-f86256e9bb5299f2
-  xudp: true
 - name: US_speednode_0179
   port: 443
   server: 172.64.68.89
@@ -83,27 +57,14 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_7|3.6MB/s
+- name: 🇩🇪DE_3|1.2MB/s
   password: 'null'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
   username: 'null'
-  x-toolall-mihomo: true
-- name: 🇩🇪DE_8|1.6MB/s|K001-260618
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125

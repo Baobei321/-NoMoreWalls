@@ -1,4 +1,13 @@
 proxies:
+- name: 🇯🇵254686 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: bstvav34c52yyiry
+  password: vn6ur865fuguzrhm
+  port: 10646
+  server: 156.231.116.252
+  sni: 156.231.116.252
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 🇯🇵 日本4|@ripaojiedian
   network: ws
@@ -253,12 +262,6 @@ proxies:
     headers:
       Host: firefly-free-nodes.pages.dev
     path: '%2F'
-- name: 🇯🇵JP_1|4.9MB/s
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

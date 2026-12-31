@@ -1,28 +1,4 @@
 proxies:
-- name: SE_speednode_0124
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 🇬🇧GB_2|3.1MB/s
-  network: xhttp
-  port: '443'
-  server: 18.239.83.73
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-  xudp: true
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000

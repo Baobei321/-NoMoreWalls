@@ -15,13 +15,6 @@ proxies:
   type: vless
   udp: true
   uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
-- name: SG_speednode_0136
-  port: 443
-  server: 154.26.139.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -95,6 +88,13 @@ proxies:
 - name: SG_speednode_0135
   port: 443
   server: 154.26.138.244
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0136
+  port: 443
+  server: 154.26.139.14
   skip-cert-verify: true
   tls: true
   type: http
