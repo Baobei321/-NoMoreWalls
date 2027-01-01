@@ -6,18 +6,3 @@ proxies:
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_1|2.7MB/s
-  network: ws
-  password: 0c075281-23c1-4e73-b52f-86e6991a537c
-  port: '8443'
-  server: 171.22.114.64
-  skip-cert-verify: false
-  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    path: /pg/li8571-f86256e9bb5299f2

@@ -31,12 +31,3 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- client-fingerprint: chrome
-  name: 🇺🇸US_27|4.0MB/s
-  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
-  port: '443'
-  server: 216.167.38.175
-  skip-cert-verify: false
-  sni: 216-167-38-175.sslip.io
-  type: trojan
-  udp: true
