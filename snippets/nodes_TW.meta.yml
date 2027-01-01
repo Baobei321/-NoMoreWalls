@@ -15,13 +15,3 @@ proxies:
   type: vless
   udp: true
   uuid: ce230b1c-49bf-4768-a504-bfef48cbf689
-- name: 🇹🇼TW_2|1.3MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
