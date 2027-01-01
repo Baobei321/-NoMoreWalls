@@ -1,4 +1,13 @@
 proxies:
+- name: 🇨🇦CA_1|2.8MB/s|P002-260618
+  port: 9443
+  server: 181.215.52.6
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: CA_speednode_0001
   port: 443
   server: 142.44.210.129

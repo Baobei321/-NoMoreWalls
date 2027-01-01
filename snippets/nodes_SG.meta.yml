@@ -1,36 +1,11 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 新加坡|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: '!!str d775f62d2182fd20'
-  server: 107.149.188.208
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
-- name: SG_speednode_0129
-  port: 443
-  server: 185.250.38.135
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇸🇬SG_2|1.9MB/s
-  password: ''
+- name: 🇸🇬SG_1|1.2MB/s
   port: 9443
   server: 149.88.99.209
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: ''
   x-toolall-mihomo: true
 - name: SG_speednode_0125
   port: 443
@@ -56,6 +31,13 @@ proxies:
 - name: SG_speednode_0128
   port: 443
   server: 154.26.138.241
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0129
+  port: 443
+  server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http

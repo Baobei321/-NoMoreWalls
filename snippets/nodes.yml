@@ -96,19 +96,6 @@ proxies:
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
-- name: 🇹🇼 台湾2|@ripaojiedian
-  network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: /images
 - alterId: 0
   cipher: auto
   name: 美国4|@ripaojiedian
@@ -125,45 +112,59 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- name: 台湾2|@ripaojiedian
+- alterId: 0
+  cipher: auto
+  name: 美国5|@ripaojiedian
   network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: '%2Fimages'
-- cipher: chacha20-ietf-poly1305
-  name: ❓Other_1|3.4MB/s
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: 130.78.27.172
-  type: ss
-  udp: true
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_3|3.8MB/s
-  port: 444
-  server: 7gqt4-g01.jp04-3771-vm0.entry.fr0307a.art
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_4|4.8MB/s
-  port: 21581
-  server: 01eb6-g01.jp03-7d22-vm0.entry.fr0307a.art
+  port: '443'
+  server: 172.67.190.164
+  servername: guanwang.awsno.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
-  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- client-fingerprint: chrome
+  name: 🇩🇪DE_1|2.7MB/s
+  network: ws
+  password: 0c075281-23c1-4e73-b52f-86e6991a537c
+  port: '8443'
+  server: 171.22.114.64
+  skip-cert-verify: false
+  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+- alterId: 0
+  cipher: auto
+  name: 🇳🇱NL_5|1.2MB/s
+  network: tcp
+  port: 11371
+  server: 95.155.131.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_27|4.0MB/s
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  port: '443'
+  server: 216.167.38.175
+  skip-cert-verify: false
+  sni: 216-167-38-175.sslip.io
+  type: trojan
+  udp: true
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

@@ -2,9 +2,53 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 🇬🇧GB_1|2.4MB/s
+  name: 🇬🇧GB_1|1.0MB/s
   network: xhttp
-  port: '443'
+  port: 443
+  server: 18.239.83.102
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+- client-fingerprint: chrome
+  name: 🇬🇧GB_2|1.4MB/s
+  network: xhttp
+  port: 443
+  server: 18.239.83.193
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    path: /
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 🇬🇧GB_3|2.6MB/s
+  network: xhttp
+  port: 443
+  server: 18.239.83.198
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 🇬🇧GB_4|1.8MB/s
+  network: xhttp
+  port: 443
   server: 18.239.83.25
   servername: uk.marzex-special.sbs
   tls: true
@@ -19,9 +63,9 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 🇬🇧GB_2|2.4MB/s
+  name: 🇬🇧GB_5|1.3MB/s
   network: xhttp
-  port: '443'
+  port: 443
   server: 18.239.83.49
   servername: uk.marzex-special.sbs
   tls: true
@@ -36,10 +80,78 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 🇬🇧GB_3|2.1MB/s
+  name: 🇬🇧GB_6|1.9MB/s
   network: xhttp
   port: '443'
-  server: 18.239.83.34
+  server: 18.239.83.3
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇬🇧GB_7|2.4MB/s
+  network: xhttp
+  port: '443'
+  server: 18.239.83.212
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇬🇧GB_8|1022KB/s
+  network: xhttp
+  port: '443'
+  server: 18.239.83.87
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 🇬🇧GB_9|2.5MB/s
+  network: xhttp
+  port: '443'
+  server: 18.239.83.70
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇬🇧GB_10|1.9MB/s
+  network: xhttp
+  port: '443'
+  server: 18.239.83.43
   servername: uk.marzex-special.sbs
   tls: true
   type: vless

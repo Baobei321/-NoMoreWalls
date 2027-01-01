@@ -7,36 +7,11 @@ proxies:
   reality-opts:
     public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
     short-id: '!!str 664f6c2dcbea3b3d'
-  server: 104.192.82.52
+  server: 104.192.82.14
   servername: www.apple.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 2cccbfc5-d9d6-42e9-9174-ed8854bef1be
-- name: 🇹🇼 台湾2|@ripaojiedian
-  network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: /images
-- name: 台湾2|@ripaojiedian
-  network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: '%2Fimages'
+  uuid: ce230b1c-49bf-4768-a504-bfef48cbf689

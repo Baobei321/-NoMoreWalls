@@ -1,13 +1,4 @@
 proxies:
-- name: 🇯🇵254686 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: bstvav34c52yyiry
-  password: vn6ur865fuguzrhm
-  port: 10646
-  server: 156.231.116.252
-  sni: 156.231.116.252
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 🇯🇵 日本4|@ripaojiedian
   network: ws
@@ -128,23 +119,22 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- client-fingerprint: firefox
-  name: 🇯🇵 日本6|@ripaojiedian
-  network: ws
-  port: 15039
-  server: 152.69.201.51
-  servername: firefly-free-nodes.pages.dev
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 日本6|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: '!!str 6fe1b8edbe2e29e7'
+  server: 172.81.96.16
+  servername: www.17173.com
   skip-cert-verify: true
   tfo: false
-  tls: true
+  tls: false
   type: vless
   udp: true
-  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
-  ws-opts:
-    headers:
-      Host: firefly-free-nodes.pages.dev
-    path: /
-    v2ray-http-upgrade: false
+  uuid: 6130c65b-4c30-4837-986e-bcbafed14344
 - client-fingerprint: chrome
   flow: ''
   name: 日本4|@ripaojiedian
@@ -247,53 +237,12 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- client-fingerprint: firefox
-  flow: ''
-  name: 日本6|@ripaojiedian
-  network: ws
-  port: 15039
-  server: 152.69.201.51
-  servername: firefly-free-nodes.pages.dev
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
-  ws-opts:
-    headers:
-      Host: firefly-free-nodes.pages.dev
-    path: '%2F'
-- name: 🇯🇵JP_1|4.4MB/s
+- name: 🇯🇵JP_1|3.5MB/s
   password: EGJDy5Kg
   port: 42000
-  server: 103.248.150.50
+  server: 103.248.150.66
   type: socks5
   username: paZFN3JA
-- name: 🇯🇵JP_2|1.8MB/s
-  port: 443
-  server: fan.587475.xyz
-  sni: fan.587475.xyz
-  tls: true
-  type: http
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_3|3.8MB/s
-  port: 444
-  server: 7gqt4-g01.jp04-3771-vm0.entry.fr0307a.art
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_4|4.8MB/s
-  port: 21581
-  server: 01eb6-g01.jp03-7d22-vm0.entry.fr0307a.art
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
