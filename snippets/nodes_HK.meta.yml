@@ -1,17 +1,1 @@
-proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 香港|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: '!!str c6b71ca78e0b8edf'
-  server: 191.223.39.205
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
+proxies: []

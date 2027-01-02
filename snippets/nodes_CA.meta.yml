@@ -1,1 +1,33 @@
-proxies: []
+proxies:
+- client-fingerprint: chrome
+  name: 🇨🇦 加拿大|@ripaojiedian
+  network: ws
+  port: 443
+  server: anecdotal-part.video-streams.org
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  flow: ''
+  name: 加拿大|@ripaojiedian
+  network: ws
+  port: 443
+  server: anecdotal-part.video-streams.org
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+    path: '%2Fws'

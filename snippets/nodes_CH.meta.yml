@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇨🇭CH_1|2.6MB/s
+  name: 🇨🇭CH_1|1.5MB/s
   network: tcp
   port: '52014'
   reality-opts:

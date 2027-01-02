@@ -1,17 +1,10 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 台湾|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: '!!str 664f6c2dcbea3b3d'
-  server: 104.192.82.14
-  servername: www.apple.com
+- name: 🇹🇼TW_2|1.4MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: '1443'
+  server: twmoon1-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: ce230b1c-49bf-4768-a504-bfef48cbf689
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=

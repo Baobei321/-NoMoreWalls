@@ -120,22 +120,6 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 日本6|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: '!!str 6fe1b8edbe2e29e7'
-  server: 172.81.96.16
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 6130c65b-4c30-4837-986e-bcbafed14344
-- client-fingerprint: chrome
   flow: ''
   name: 日本4|@ripaojiedian
   network: ws

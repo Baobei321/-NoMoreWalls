@@ -89,13 +89,6 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- cipher: chacha20-ietf-poly1305
-  name: 德国|@ripaojiedian
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: 美国4|@ripaojiedian
@@ -128,13 +121,46 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
+- alterId: '0'
+  cipher: auto
+  name: 🇵🇹PT_1|1.5MB/s
+  network: tcp
+  port: '1270'
+  server: 185.222.203.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇳🇱NL_2|2.3MB/s
+  network: tcp
+  port: 11371
+  server: 95.155.131.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_41|1.8MB/s
-  port: 11371
-  server: 31.56.102.33
+  name: 🇵🇹PT_2|2.7MB/s
+  port: 1270
+  server: 185.222.203.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇦UA_1|2.8MB/s
+  password: c34c21b6-e9b4-3780-8f30-2c8308877b41
+  port: '20070'
+  server: 112.49.58.0
+  type: ss
+  udp: true

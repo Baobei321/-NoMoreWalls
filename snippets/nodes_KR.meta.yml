@@ -16,22 +16,6 @@ proxies:
       Host: firefly-free-nodes.pages.dev
     path: /
     v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 韩国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: '!!str bd4d01addd9e9d51'
-  server: 107.149.126.51
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 52d0b94b-dc57-4344-9376-4d7c74dde267
 - client-fingerprint: firefox
   flow: ''
   name: 韩国2|@ripaojiedian
